@@ -26,4 +26,6 @@ Windows，Node.js 24.24.0，Python 3.12.6，pytest 8.3.5。使用完整依赖环
 
 用 [插画](assets/fitmirror-banner.png)生成 ONNX 测试输入。以项目现有的 Lite 分片和 Python Lite 模型为参考，使用完整 Python 环境额外安装 onnxruntime 后执行 `python tests/pose-onnx/export_reference.py`。常规测试直接使用已存的固定输出。
 
+本地微信开发者工具的 wcc.exe 编译了 9 个 WXML 文件，wcsc.exe 编译了 10 个 WXSS 文件，两者退出码均为 0。桌面 Chrome 断网打开演示页，5 个视频均能切换和播放，未发起 HTTP 请求。
+
 微信工具内另需完整编译和真机验收。目标硬件、摄像头、相册、耗电、帧率和端到端延迟都不能从合成基准中推断。

@@ -6,6 +6,10 @@
 
 [播放或下载 65 秒算法演示](https://raw.githubusercontent.com/Episodes202/FitMirror/main/demos/FitMirror.mp4)　[查看 Web 系统实录](demos/04-web.mp4)　[代码审查路线](docs/REVIEW.md)　[复现与测试](docs/TESTING.md)　[文档索引](docs/README.md)
 
+**结题答辩**　[演示文稿 PDF](defense/FitMirror.pdf)　[下载 PPTX](https://raw.githubusercontent.com/Episodes202/FitMirror/main/defense/FitMirror.pptx)　[讲稿与常见问题](defense/README.md)　[结题报告 PDF](report/main.pdf)　[LaTeX 源码](report/)　[验证空表](docs/validation/)
+
+现场可[下载完整仓库](https://github.com/Episodes202/FitMirror/archive/refs/heads/main.zip)并解压，双击 `demos/index.html` 离线播放。按 0 播放合集，1–3 播放分段，4 切换到系统操作，F 进入全屏。
+
 ## 看三个例子
 
 [![深蹲示例，前五个完整周期后出现两次半程](demos/preview.gif)](demos/FitMirror.mp4)
@@ -67,6 +71,7 @@ flowchart LR
 | [Server/fitmirror](Server/fitmirror/) | Python 参考实现、单用户兼容 API、可选云身份与备份。网页代码在 [Server/web](Server/web/) |
 | [Server/evaluation](Server/evaluation/) | 固定场景基准、消融、独立标注清单校验与指标 |
 | [tests](tests/) · [客户端测试](MiniProgram/tests/) · [服务端测试](Server/tests/) | 模型分包、对照输入、离线流程、存储、接口与评测边界 |
+| [report](report/) · [defense](defense/) | LaTeX 源文件与图表脚本、结题报告、演示文稿和逐页讲稿 |
 | [tools](tools/) · [demos](demos/) · [docs](docs/) | 模型构建、标定、语音生成、演示、测试结果与项目文档 |
 
 ## 结果与局限

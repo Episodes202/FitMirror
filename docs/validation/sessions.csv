@@ -1,0 +1,1 @@
+participant_id,split,clip_id,exercise,view,input_source,engine_actual,model_version,rules_version,app_commit,duration_s,framing,occlusion,evaluable,reason

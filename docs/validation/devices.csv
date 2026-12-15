@@ -1,0 +1,1 @@
+run_id,device_model,os_version,client_version,engine_actual,app_commit,input_size,sampling_policy,warmup_s,window_s,repeat,input_frames,processed_frames,displayed_frames,dropped_frames,valid_frames,processing_fps,latency_end_event,mean_ms,p95_ms,notes

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>FitMirror 课堂演示</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #071d21;
+        color: #f5faf9;
+        font:
+          16px/1.6 'Microsoft YaHei',
+          system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(94vw, 1460px);
+        margin: auto;
+      }
+      header,
+      footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      header {
+        padding: clamp(14px, 3vh, 36px) 0 18px;
+      }
+      h1 {
+        font-size: clamp(22px, 2.3vw, 34px);
+        margin: 0;
+        letter-spacing: -0.04em;
+      }
+      h1 span {
+        color: #68e4cd;
+        margin-left: 14px;
+        font-size: 0.65em;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+      }
+      small,
+      footer {
+        color: #b0c7c6;
+        font-size: 14px;
+      }
+      section {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(270px, 23%);
+        gap: 2.2vw;
+        align-items: center;
+      }
+      video {
+        width: 100%;
+        aspect-ratio: 16/9;
+        max-height: calc(100vh - 172px);
+        display: block;
+        background: #031315;
+        outline: 1px solid #285250;
+        object-fit: contain;
+      }
+      nav {
+        display: grid;
+      }
+      button {
+        font: inherit;
+        font-size: clamp(16px, 1.32vw, 21px);
+        display: grid;
+        grid-template-columns: 2em 1fr auto;
+        align-items: center;
+        color: inherit;
+        background: transparent;
+        border: 0;
+        border-bottom: 1px solid #264446;
+        text-align: left;
+        padding: clamp(9px, 1.8vh, 21px) 10px;
+        cursor: pointer;
+      }
+      button span {
+        color: #81a8a7;
+        font-size: 0.78em;
+      }
+      button[aria-pressed='true'] {
+        background: #12443f;
+        color: #78efcf;
+        font-weight: bold;
+      }
+      button:hover {
+        background: #16534f;
+      }
+      button:focus-visible,
+      a:focus-visible {
+        outline: 2px solid #ffbf68;
+        outline-offset: -2px;
+      }
+      a {
+        color: #88e3cf;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      h2 {
+        font-size: clamp(18px, 1.52vw, 24px);
+        line-height: 1.45;
+        color: #8aedda;
+        margin: 1.4em 0 0.4em;
+      }
+      p {
+        margin: 0;
+        color: #d9eae9;
+        font-size: clamp(15px, 1.18vw, 19px);
+      }
+      #desc {
+        min-height: 4.8em;
+      }
+      footer {
+        border-top: 1px solid #284649;
+        margin: 23px 0;
+        padding-top: 15px;
+      }
+      #err {
+        color: #ffd997;
+        margin-top: 1em;
+      }
+      @media (max-width: 900px), (max-height: 560px) {
+        section {
+          display: block;
+        }
+        nav {
+          display: flex;
+          flex-wrap: wrap;
+          margin-top: 12px;
+          gap: 2px;
+        }
+        button {
+          display: inline-flex;
+          gap: 0.42em;
+          justify-content: center;
+          flex: 1 0 auto;
+          padding: 9px;
+        }
+        button small {
+          display: none;
+        }
+        header {
+          gap: 0;
+        }
+        #desc {
+          min-height: auto;
+        }
+        video {
+          max-height: 65vh;
+        }
+        h2 {
+          margin-top: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>FitMirror <span>课堂演示</span></h1>
+        <small>合成关键点输入　·　无真人影像　·　无声视频</small>
+      </header>
+      <section aria-label="演示播放器">
+        <div>
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            aria-label="FitMirror 演示视频"
+            poster="01-squat.png"
+            src="FitMirror.mp4"
+          ></video>
+          <p hidden id="err">
+            视频未能播放。请先完整解压 demos 文件夹，或用本机播放器打开下方的 MP4。
+          </p>
+        </div>
+        <aside>
+          <nav aria-label="选择演示">
+            <button data-file="FitMirror" data-poster="01-squat" aria-pressed="true">
+              <span>0</span>动作合集<small>65 秒</small>
+            </button>
+            <button data-file="01-squat" aria-pressed="false">
+              <span>1</span>深蹲<small>25 秒</small>
+            </button>
+            <button data-file="02-pushup" aria-pressed="false">
+              <span>2</span>俯卧撑<small>20 秒</small>
+            </button>
+            <button data-file="03-plank" aria-pressed="false">
+              <span>3</span>平板支撑<small>20 秒</small>
+            </button>
+            <button data-file="04-web" data-poster="web-training" aria-pressed="false">
+              <span>4</span>Web 系统实录<small>25 秒</small>
+            </button>
+          </nav>
+          <div aria-live="polite">
+            <h2 id="title">七次起落，应该记几次？</h2>
+            <p id="desc">端侧分析引擎逐帧回放。第 25 秒切到俯卧撑，第 45 秒切到平板支撑。</p>
+          </div>
+        </aside>
+      </section>
+      <footer>
+        <span>按 0–4 切换视频　·　空格播放或暂停　·　F 全屏　·　Esc 退出全屏</span>
+        <a id="direct" href="FitMirror.mp4">直接打开当前 MP4 ↗</a>
+      </footer>
+    </main>
+    <script>
+      'use strict';
+      const video = document.querySelector('video');
+      const buttons = [...document.querySelectorAll('button')];
+      const title = document.querySelector('#title');
+      const desc = document.querySelector('#desc');
+      const errorMessage = document.querySelector('#err');
+      const clips = [
+        [title.textContent, desc.textContent],
+        [
+          '五次完整，两次半程',
+          '前五次回到站立位置后计数。最后两次幅度不足，系统把它们记在半程尝试中。',
+        ],
+        [
+          '完成五次，仍有三类提示',
+          '曲线反映肘角变化。除了计数，这组动作还触发了幅度不足、塌腰和不稳定提示。',
+        ],
+        [
+          '有效时间停在 2.70 秒',
+          '髋部偏高时计时暂停。姿态恢复后继续累计，14.95 秒输入中有效保持 6.60 秒。',
+        ],
+        [
+          '从训练样例到历史记录',
+          '本机 Web 兼容入口实录。合成样例得到五次完整、两次半程。报告里的 100% 表示有效帧占比。',
+        ],
+      ];
+      function play() {
+        video.play().catch((err) => {
+          if (err.name !== 'AbortError') errorMessage.hidden = false;
+        });
+      }
+      function select(i) {
+        errorMessage.hidden = true;
+        const item = buttons[i].dataset;
+        video.poster = (item.poster || item.file) + '.png';
+        video.src = item.file + '.mp4';
+        document.querySelector('#direct').href = item.file + '.mp4';
+        [title.textContent, desc.textContent] = clips[i];
+        buttons.forEach((b, n) => b.setAttribute('aria-pressed', String(i === n)));
+        play();
+      }
+      buttons.forEach((b, i) => b.addEventListener('click', () => select(i)));
+      video.addEventListener('error', () => {
+        errorMessage.hidden = false;
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.repeat || e.altKey || e.ctrlKey || e.metaKey) return;
+        if (/^[0-4]$/.test(e.key)) select(Number(e.key));
+        else if (e.code === 'Space') {
+          e.preventDefault();
+          if (video.paused) play();
+          else video.pause();
+        } else if (e.key.toLowerCase() === 'f') {
+          if (document.fullscreenElement) document.exitFullscreen();
+          else if (video.requestFullscreen) video.requestFullscreen().catch(() => video.focus());
+          else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+        }
+      });
+    </script>
+  </body>
+</html>

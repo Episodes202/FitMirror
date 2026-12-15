@@ -29,3 +29,7 @@ history_talk.md
 *.xdv
 *.nav
 *.snm
+# Keep participant data and completed forms outside the repository.
+/validation-private/
+/recordings/
+/docs/validation/*.xlsx
