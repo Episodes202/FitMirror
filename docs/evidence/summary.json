@@ -1,0 +1,53 @@
+{
+  "B0": {
+    "synthetic_dynamic_cases": 18,
+    "exact_count_cases": 15,
+    "synthetic_count_mae": 0.16666666666666666,
+    "human_accuracy_claim": false
+  },
+  "B1": {
+    "synthetic_dynamic_cases": 18,
+    "exact_count_cases": 18,
+    "synthetic_count_mae": 0,
+    "human_accuracy_claim": false
+  },
+  "B2": {
+    "synthetic_dynamic_cases": 18,
+    "exact_count_cases": 18,
+    "synthetic_count_mae": 0,
+    "human_accuracy_claim": false
+  },
+  "ours": {
+    "synthetic_dynamic_cases": 18,
+    "exact_count_cases": 18,
+    "synthetic_count_mae": 0,
+    "human_accuracy_claim": false
+  },
+  "no_smoothing": {
+    "synthetic_dynamic_cases": 18,
+    "exact_count_cases": 18,
+    "synthetic_count_mae": 0,
+    "human_accuracy_claim": false
+  },
+  "no_dtw": {
+    "synthetic_dynamic_cases": 18,
+    "exact_count_cases": 18,
+    "synthetic_count_mae": 0,
+    "human_accuracy_claim": false
+  },
+  "no_calibration": {
+    "synthetic_dynamic_cases": 18,
+    "exact_count_cases": 18,
+    "synthetic_count_mae": 0,
+    "human_accuracy_claim": false
+  },
+  "no_features": {
+    "synthetic_dynamic_cases": 18,
+    "exact_count_cases": 18,
+    "synthetic_count_mae": 0,
+    "human_accuracy_claim": false
+  },
+  "method": "fitmirror-1.0.0-provisional",
+  "rules": "rules-1.2-provisional",
+  "scope": "synthetic_landmarks_only"
+}

@@ -1,0 +1,4 @@
+MiniProgram/package*/
+MiniProgram/utils/mediapipe-model.js
+MiniProgram/utils/shadow-template.js
+tests/pose-onnx/*.gz

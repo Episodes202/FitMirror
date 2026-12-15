@@ -1,0 +1,50 @@
+EC3D 15 fps: sequences flagged, before -> after
+  squat_depth
+     correct           0/123 ->   0/123
+     not_low_enough   11/63 ->  30/63 <- target
+     knees_inward      1/69 ->  20/69
+     front_bended      3/72 ->   3/72
+     feet_too_wide     0/69 ->   0/69
+     unknown           0/27 ->   6/27
+  squat_knee_valgus
+     correct           3/41 ->   0/41
+     not_low_enough    2/21 ->   0/21
+     knees_inward     23/23 ->  23/23 <- target
+     front_bended     10/24 ->   2/24
+     feet_too_wide    10/23 ->   9/23
+     unknown           4/9 ->   0/9
+  squat_trunk_lean
+     correct           0/123 ->   0/123
+     not_low_enough    0/63 ->   0/63
+     knees_inward      0/69 ->   0/69
+     front_bended      1/72 ->   1/72
+     feet_too_wide     0/69 ->   0/69
+     unknown           0/27 ->   0/27
+  squat reps==1: {'side': '131/141', 'side+20': '133/141', 'side-20': '132/141', 'front': '137/141'}
+EC3D 10 fps: sequences flagged, before -> after
+  squat_depth
+     correct           0/123
+     not_low_enough   30/63 <- target
+     knees_inward     20/69
+     front_bended      3/72
+     feet_too_wide     0/69
+     unknown           6/27
+  squat_knee_valgus
+     correct           0/41
+     not_low_enough    0/21
+     knees_inward     22/23 <- target
+     front_bended      2/24
+     feet_too_wide     8/23
+     unknown           0/9
+  squat_trunk_lean
+     correct           0/123
+     not_low_enough    0/63
+     knees_inward      0/69
+     front_bended      2/72
+     feet_too_wide     0/69
+     unknown           0/27
+  squat reps==1: {'side': '131/141', 'side+20': '133/141', 'side-20': '132/141', 'front': '137/141'}
+MM-Fit before squat: framed 64/64 reps 637/639 exact 62 |err|<=1 64 over 0 valgus-sets 39
+MM-Fit before pushup: framed 43/65 reps 157/428 exact 5 |err|<=1 9 over 0 valgus-sets -
+MM-Fit after squat: framed 64/64 reps 637/639 exact 62 |err|<=1 64 over 0 valgus-sets 33
+MM-Fit after pushup: framed 43/65 reps 331/428 exact 18 |err|<=1 23 over 1 valgus-sets -

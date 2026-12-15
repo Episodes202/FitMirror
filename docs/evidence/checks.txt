@@ -1,0 +1,25 @@
+Node v24.24.0 Python 3.12.6
+# tests 125
+# suites 0
+# pass 125
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2261.5866
+{
+  "status": "PASS",
+  "checks": 39,
+  "networkCalls": 0,
+  "localSessions": 12,
+  "mixed": {
+    "reps": 5,
+    "partial_reps": 2
+  },
+  "restart": "persisted",
+  "simulatorPose": "explicitly unsupported"
+}
+
+129 passed, 5 warnings in 20.67s
+Loopback HTTP PASS 34 checks
+Synthetic benchmark 24 scenarios {'B0': (15, 18), 'B1': (18, 18), 'B2': (18, 18), 'ours': (18, 18), 'no_smoothing': (18, 18), 'no_dtw': (18, 18), 'no_calibration': (18, 18), 'no_features': (18, 18)}

@@ -1,0 +1,1 @@
+.leaderboard-intro{margin-top:30rpx}.connect-button{margin-top:25rpx}.rank-row{gap:20rpx}.rank-number{font-size:34rpx;font-weight:700;color:#8aa994;width:45rpx}.rank-name{font-size:27rpx;font-weight:650;flex:1;word-break:break-all}.rank-value{font-size:34rpx;font-weight:700}.rank-value text{font-size:21rpx;color:#88a28f;margin-left:8rpx}.notice{margin-top:25rpx}

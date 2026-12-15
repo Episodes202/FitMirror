@@ -1,0 +1,131 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/train/train",
+    "pages/report/report",
+    "pages/history/history",
+    "pages/calibration/calibration",
+    "pages/knowledge/knowledge",
+    "pages/profile/profile",
+    "pages/leaderboard/leaderboard"
+  ],
+  "window": {
+    "navigationBarTitleText": "FitMirror",
+    "navigationBarBackgroundColor": "#F5F7F8",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F5F7F8",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#84928F",
+    "selectedColor": "#177660",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "训练",
+        "iconPath": "assets/train.png",
+        "selectedIconPath": "assets/train-active.png"
+      },
+      {
+        "pagePath": "pages/history/history",
+        "text": "记录",
+        "iconPath": "assets/history.png",
+        "selectedIconPath": "assets/history-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "assets/profile.png",
+        "selectedIconPath": "assets/profile-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "renderer": "webview",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "subpackages": [
+    {
+      "root": "packageHeavy01",
+      "name": "heavy01",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy02",
+      "name": "heavy02",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy03",
+      "name": "heavy03",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy04",
+      "name": "heavy04",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy05",
+      "name": "heavy05",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy06",
+      "name": "heavy06",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy07",
+      "name": "heavy07",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy08",
+      "name": "heavy08",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy09",
+      "name": "heavy09",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy10",
+      "name": "heavy10",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy11",
+      "name": "heavy11",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy12",
+      "name": "heavy12",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy13",
+      "name": "heavy13",
+      "pages": []
+    },
+    {
+      "root": "packageHeavy14",
+      "name": "heavy14",
+      "pages": []
+    },
+    {
+      "root": "packageLite01",
+      "name": "lite01",
+      "pages": []
+    },
+    {
+      "root": "packageLite02",
+      "name": "lite02",
+      "pages": []
+    }
+  ]
+}

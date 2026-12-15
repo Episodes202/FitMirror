@@ -1,0 +1,41 @@
+[
+  {
+    "exercise": "squat",
+    "scenario": "mixed",
+    "frames": 405,
+    "seconds": 20.2,
+    "complete": 5,
+    "partial": 2,
+    "hold": 0,
+    "posture": [
+      "squat_depth"
+    ]
+  },
+  {
+    "exercise": "pushup",
+    "scenario": "errors",
+    "frames": 295,
+    "seconds": 14.7,
+    "complete": 5,
+    "partial": 0,
+    "hold": 0,
+    "posture": [
+      "pushup_depth",
+      "pushup_hip_sag",
+      "pushup_instability"
+    ]
+  },
+  {
+    "exercise": "plank",
+    "scenario": "errors",
+    "frames": 300,
+    "seconds": 14.95,
+    "complete": 0,
+    "partial": 0,
+    "hold": 6.6,
+    "posture": [
+      "plank_hip_sag",
+      "plank_hips_high"
+    ]
+  }
+]

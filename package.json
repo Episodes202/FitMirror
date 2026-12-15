@@ -1,0 +1,11 @@
+{
+  "name": "fitmirror-workspace",
+  "private": true,
+  "description": "Development checks for the FitMirror WeChat mini program",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node --test MiniProgram/tests/*.test.js tests/local-analysis/*.test.js tests/pose-onnx/*.test.js",
+    "test:offline": "node MiniProgram/tests/offline.integration.js",
+    "check": "npm test && npm run test:offline"
+  }
+}

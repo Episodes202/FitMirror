@@ -1,0 +1,37 @@
+EC3D end-to-end with rules-1.2 (sequences flagged / total)
+  squat_trunk_shin
+     correct           4/123
+     front_bended     60/72
+     feet_too_wide     0/69
+     knees_inward     10/69
+     not_low_enough    2/63
+     unknown           1/27
+  squat_stance_wide
+     correct           0/41
+     front_bended      0/24
+     feet_too_wide    23/23
+     knees_inward      1/23
+     not_low_enough    0/21
+     unknown           0/9
+  squat_knee_valgus
+     correct           0/41
+     front_bended      2/24
+     feet_too_wide     0/23
+     knees_inward     23/23
+     not_low_enough    0/21
+     unknown           0/9
+  squat_depth
+     correct           0/123
+     front_bended      3/72
+     feet_too_wide     0/69
+     knees_inward     20/69
+     not_low_enough   30/63
+     unknown           6/27
+  squat_trunk_lean
+     correct           0/123
+     front_bended      1/72
+     feet_too_wide     0/69
+     knees_inward      0/69
+     not_low_enough    0/63
+     unknown           0/27
+  squat reps==1: {'side': '131/141', 'front': '137/141'}

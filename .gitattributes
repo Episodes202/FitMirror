@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.wasm binary
+*.task binary
+*.png binary
+*.m4a binary
+*.gz binary
+*.mp4 binary
+*.pdf binary
+*.gif binary
+*.pptx binary
