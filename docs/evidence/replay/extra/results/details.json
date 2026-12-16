@@ -1,0 +1,5716 @@
+[
+  {
+    "id": "P01",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P01",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P01",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P01",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P01",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P01",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P02",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P02",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P02",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P02",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P02",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P02",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 0,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [],
+    "phases": {
+      "unassessable": 150
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 150
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P03",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 1,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      119.840691,
+      119.840691
+    ],
+    "phases": {
+      "unassessable": 149,
+      "bottom": 1
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 149
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P03",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 1,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      119.840691,
+      119.840691
+    ],
+    "phases": {
+      "unassessable": 149,
+      "prepare": 1
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 149
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P03",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 1,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      119.840691,
+      119.840691
+    ],
+    "phases": {
+      "unassessable": 149,
+      "prepare": 1
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 149
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P03",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 1,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      119.840691,
+      119.840691
+    ],
+    "phases": {
+      "unassessable": 149,
+      "prepare": 1
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 149
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P03",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 1,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      119.840691,
+      119.840691
+    ],
+    "phases": {
+      "unassessable": 149,
+      "prepare": 1
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 149
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P03",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 1,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      119.840691,
+      119.840691
+    ],
+    "phases": {
+      "unassessable": 149,
+      "prepare": 1
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 149
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P04",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 128,
+    "reps": 3,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      58.016978,
+      163.84165
+    ],
+    "phases": {
+      "descent": 5,
+      "bottom": 91,
+      "unassessable": 22,
+      "ascent": 7,
+      "ready": 25
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 22
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        1.6349666666666667,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        2.4024,
+        3.9039,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        4.537866666666667,
+        4.971633333333333,
+        true,
+        "B0_counted_event_at_session_end"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P04",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 128,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      58.016978,
+      163.84165
+    ],
+    "phases": {
+      "prepare": 108,
+      "unassessable": 22,
+      "ready": 12,
+      "descent": 6,
+      "bottom": 2
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 22
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        4.7047,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P04",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 128,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      58.016978,
+      163.84165
+    ],
+    "phases": {
+      "prepare": 108,
+      "unassessable": 22,
+      "ready": 12,
+      "descent": 6,
+      "bottom": 2
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 22
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        4.7047,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P04",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 128,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      58.016978,
+      163.84165
+    ],
+    "phases": {
+      "prepare": 52,
+      "unassessable": 22,
+      "ready": 23,
+      "descent": 8,
+      "bottom": 34,
+      "ascent": 11
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 22
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.5025,
+        4.0040000000000004,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.637966666666666,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P04",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 128,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      58.016978,
+      163.84165
+    ],
+    "phases": {
+      "prepare": 108,
+      "unassessable": 22,
+      "ready": 12,
+      "descent": 6,
+      "bottom": 2
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 22
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        4.7047,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P04",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 128,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      58.016978,
+      163.84165
+    ],
+    "phases": {
+      "prepare": 48,
+      "unassessable": 22,
+      "ready": 27,
+      "descent": 8,
+      "bottom": 34,
+      "ascent": 11
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 22
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.5025,
+        4.0040000000000004,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.637966666666666,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P05",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 134,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 43,
+    "angles": [
+      61.882779,
+      162.543339
+    ],
+    "phases": {
+      "bottom": 83,
+      "unassessable": 16,
+      "ready": 43,
+      "descent": 5,
+      "ascent": 3
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 16
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        1.0343666666666667,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        1.6683333333333334,
+        3.069733333333333,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        3.937266666666667,
+        4.971633333333333,
+        true,
+        "B0_counted_event_at_session_end"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P05",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 134,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 43,
+    "angles": [
+      61.882779,
+      162.543339
+    ],
+    "phases": {
+      "prepare": 28,
+      "unassessable": 16,
+      "ready": 44,
+      "descent": 12,
+      "bottom": 48,
+      "ascent": 2
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 16
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.8351666666666666,
+        3.2365666666666666,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.1041,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P05",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 134,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 43,
+    "angles": [
+      61.882779,
+      162.543339
+    ],
+    "phases": {
+      "prepare": 28,
+      "unassessable": 16,
+      "ready": 44,
+      "descent": 12,
+      "bottom": 48,
+      "ascent": 2
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 16
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.8351666666666666,
+        3.2365666666666666,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.1041,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P05",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 134,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 43,
+    "angles": [
+      61.882779,
+      162.543339
+    ],
+    "phases": {
+      "prepare": 26,
+      "unassessable": 16,
+      "ready": 44,
+      "descent": 8,
+      "bottom": 40,
+      "ascent": 16
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 16
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.7684333333333333,
+        3.1698333333333335,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.037366666666666,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P05",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 134,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 43,
+    "angles": [
+      61.882779,
+      162.543339
+    ],
+    "phases": {
+      "prepare": 28,
+      "unassessable": 16,
+      "ready": 45,
+      "descent": 12,
+      "bottom": 48,
+      "ascent": 1
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 16
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.8351666666666666,
+        3.2032000000000003,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.1041,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P05",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 134,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 43,
+    "angles": [
+      61.882779,
+      162.543339
+    ],
+    "phases": {
+      "prepare": 26,
+      "unassessable": 16,
+      "ready": 45,
+      "descent": 8,
+      "bottom": 40,
+      "ascent": 15
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 16
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.7684333333333333,
+        3.1364666666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.037366666666666,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P06",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 127,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      69.362743,
+      161.973207
+    ],
+    "phases": {
+      "unassessable": 23,
+      "bottom": 63,
+      "ascent": 8,
+      "ready": 50,
+      "descent": 6
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 23
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.06673333333333334,
+        0.33366666666666667,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        1.1678333333333333,
+        2.6026000000000002,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        3.4367666666666667,
+        4.871533333333334,
+        true,
+        "B0_threshold_event_reset"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P06",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 127,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      69.362743,
+      161.973207
+    ],
+    "phases": {
+      "unassessable": 23,
+      "prepare": 10,
+      "ready": 49,
+      "descent": 13,
+      "bottom": 52,
+      "ascent": 3
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 23
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.3346666666666667,
+        2.769433333333333,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.6036000000000006,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P06",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 127,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      69.362743,
+      161.973207
+    ],
+    "phases": {
+      "unassessable": 23,
+      "prepare": 10,
+      "ready": 49,
+      "descent": 13,
+      "bottom": 52,
+      "ascent": 3
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 23
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.3346666666666667,
+        2.769433333333333,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.6036000000000006,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P06",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 127,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      69.362743,
+      161.973207
+    ],
+    "phases": {
+      "unassessable": 23,
+      "prepare": 8,
+      "ready": 50,
+      "descent": 11,
+      "bottom": 42,
+      "ascent": 16
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 23
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.2679333333333334,
+        2.7027,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.5368666666666666,
+        4.971633333333333,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P06",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 127,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      69.362743,
+      161.973207
+    ],
+    "phases": {
+      "unassessable": 23,
+      "prepare": 9,
+      "ready": 51,
+      "descent": 13,
+      "bottom": 52,
+      "ascent": 2
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 23
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.3346666666666667,
+        2.736066666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.6036000000000006,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P06",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 127,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      69.362743,
+      161.973207
+    ],
+    "phases": {
+      "unassessable": 23,
+      "prepare": 7,
+      "ready": 53,
+      "descent": 11,
+      "bottom": 42,
+      "ascent": 14
+    },
+    "reasons": {
+      "\u8eab\u4f53\u88ab\u753b\u9762\u88c1\u5207\uff0c\u8bf7\u9000\u540e\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 23
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.2679333333333334,
+        2.6693333333333333,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.5368666666666666,
+        4.938266666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P07",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 148,
+    "reps": 3,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 61,
+    "angles": [
+      62.51525,
+      168.006285
+    ],
+    "phases": {
+      "ready": 61,
+      "descent": 10,
+      "bottom": 71,
+      "unassessable": 2,
+      "ascent": 6
+    },
+    "reasons": {
+      "\u5c1a\u672a\u68c0\u6d4b\u5230\u5b8c\u6574\u4eba\u4f53\uff0c\u8bf7\u8c03\u6574\u8ddd\u79bb\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 2
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.3003,
+        1.5348666666666666,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        2.435766666666667,
+        3.636966666666667,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        4.637966666666666,
+        4.971633333333333,
+        true,
+        "B0_counted_event_at_session_end"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P07",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 148,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 61,
+    "angles": [
+      62.51525,
+      168.006285
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 66,
+      "descent": 18,
+      "bottom": 35,
+      "unassessable": 2,
+      "ascent": 24
+    },
+    "reasons": {
+      "\u5c1a\u672a\u68c0\u6d4b\u5230\u5b8c\u6574\u4eba\u4f53\uff0c\u8bf7\u8c03\u6574\u8ddd\u79bb\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 2
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.46713333333333334,
+        1.7017,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.6026000000000002,
+        3.8038,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.8048,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P07",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 148,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 61,
+    "angles": [
+      62.51525,
+      168.006285
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 66,
+      "descent": 18,
+      "bottom": 35,
+      "unassessable": 2,
+      "ascent": 24
+    },
+    "reasons": {
+      "\u5c1a\u672a\u68c0\u6d4b\u5230\u5b8c\u6574\u4eba\u4f53\uff0c\u8bf7\u8c03\u6574\u8ddd\u79bb\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 2
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.46713333333333334,
+        1.7017,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.6026000000000002,
+        3.8038,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.8048,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P07",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 148,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 61,
+    "angles": [
+      62.51525,
+      168.006285
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 66,
+      "descent": 12,
+      "bottom": 43,
+      "unassessable": 2,
+      "ascent": 24
+    },
+    "reasons": {
+      "\u5c1a\u672a\u68c0\u6d4b\u5230\u5b8c\u6574\u4eba\u4f53\uff0c\u8bf7\u8c03\u6574\u8ddd\u79bb\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 2
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.40040000000000003,
+        1.6349666666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.5358666666666667,
+        3.7370666666666668,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.738066666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P07",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 148,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 61,
+    "angles": [
+      62.51525,
+      168.006285
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 68,
+      "descent": 18,
+      "bottom": 35,
+      "unassessable": 2,
+      "ascent": 22
+    },
+    "reasons": {
+      "\u5c1a\u672a\u68c0\u6d4b\u5230\u5b8c\u6574\u4eba\u4f53\uff0c\u8bf7\u8c03\u6574\u8ddd\u79bb\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 2
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.46713333333333334,
+        1.6683333333333334,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.6026000000000002,
+        3.7704333333333335,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.8048,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P07",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 148,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 61,
+    "angles": [
+      62.51525,
+      168.006285
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 68,
+      "descent": 12,
+      "bottom": 43,
+      "unassessable": 2,
+      "ascent": 22
+    },
+    "reasons": {
+      "\u5c1a\u672a\u68c0\u6d4b\u5230\u5b8c\u6574\u4eba\u4f53\uff0c\u8bf7\u8c03\u6574\u8ddd\u79bb\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 2
+    },
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.40040000000000003,
+        1.6016000000000001,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.5358666666666667,
+        3.7037,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.738066666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P08",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 55,
+    "angles": [
+      66.36854,
+      166.15335
+    ],
+    "phases": {
+      "bottom": 80,
+      "ascent": 6,
+      "descent": 9,
+      "ready": 55
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        0.8341666666666667,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        1.7684333333333333,
+        3.1031,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        4.070733333333333,
+        4.971633333333333,
+        true,
+        "B0_counted_event_at_session_end"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P08",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 55,
+    "angles": [
+      66.36854,
+      166.15335
+    ],
+    "phases": {
+      "prepare": 30,
+      "ready": 57,
+      "descent": 12,
+      "bottom": 16,
+      "ascent": 35
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.9352666666666667,
+        3.2699333333333334,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.237566666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P08",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 55,
+    "angles": [
+      66.36854,
+      166.15335
+    ],
+    "phases": {
+      "prepare": 30,
+      "ready": 57,
+      "descent": 12,
+      "bottom": 16,
+      "ascent": 35
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.9352666666666667,
+        3.2699333333333334,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.237566666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P08",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 55,
+    "angles": [
+      66.36854,
+      166.15335
+    ],
+    "phases": {
+      "prepare": 28,
+      "ready": 57,
+      "descent": 8,
+      "bottom": 20,
+      "ascent": 37
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.8685333333333334,
+        3.2032000000000003,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.170833333333333,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P08",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 55,
+    "angles": [
+      66.36854,
+      166.15335
+    ],
+    "phases": {
+      "prepare": 29,
+      "ready": 59,
+      "descent": 12,
+      "bottom": 16,
+      "ascent": 34
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.9352666666666667,
+        3.2365666666666666,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.237566666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P08",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 55,
+    "angles": [
+      66.36854,
+      166.15335
+    ],
+    "phases": {
+      "prepare": 27,
+      "ready": 59,
+      "descent": 8,
+      "bottom": 20,
+      "ascent": 36
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.8685333333333334,
+        3.1698333333333335,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.170833333333333,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P09",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 70,
+    "angles": [
+      72.650734,
+      165.857523
+    ],
+    "phases": {
+      "bottom": 64,
+      "ascent": 10,
+      "ready": 70,
+      "descent": 6
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        0.26693333333333336,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        1.3346666666666667,
+        2.435766666666667,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        3.6036000000000006,
+        4.8048,
+        true,
+        "B0_threshold_event_reset"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P09",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 70,
+    "angles": [
+      72.650734,
+      165.857523
+    ],
+    "phases": {
+      "prepare": 13,
+      "ready": 68,
+      "descent": 12,
+      "bottom": 21,
+      "ascent": 36
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.5015,
+        2.6026000000000002,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.7704333333333335,
+        4.971633333333333,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P09",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 70,
+    "angles": [
+      72.650734,
+      165.857523
+    ],
+    "phases": {
+      "prepare": 13,
+      "ready": 68,
+      "descent": 12,
+      "bottom": 21,
+      "ascent": 36
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.5015,
+        2.6026000000000002,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.7704333333333335,
+        4.971633333333333,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P09",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 70,
+    "angles": [
+      72.650734,
+      165.857523
+    ],
+    "phases": {
+      "prepare": 11,
+      "ready": 70,
+      "descent": 8,
+      "bottom": 25,
+      "ascent": 36
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.4347666666666667,
+        2.5358666666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.7037,
+        4.9049000000000005,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P09",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 70,
+    "angles": [
+      72.650734,
+      165.857523
+    ],
+    "phases": {
+      "prepare": 13,
+      "ready": 69,
+      "descent": 12,
+      "bottom": 21,
+      "ascent": 35
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.5015,
+        2.6026000000000002,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.7704333333333335,
+        4.938266666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P09",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 70,
+    "angles": [
+      72.650734,
+      165.857523
+    ],
+    "phases": {
+      "prepare": 11,
+      "ready": 71,
+      "descent": 8,
+      "bottom": 25,
+      "ascent": 35
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.4347666666666667,
+        2.5358666666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.7037,
+        4.871533333333334,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P15",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 2.736066666666667,
+    "first_ms": 0,
+    "last_ms": 2736.066666666667,
+    "frames": 83,
+    "valid": 83,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      78.994997,
+      129.602107
+    ],
+    "phases": {
+      "bottom": 83
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        2.736066666666667,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P15",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 2.736066666666667,
+    "first_ms": 0,
+    "last_ms": 2736.066666666667,
+    "frames": 83,
+    "valid": 83,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      78.994997,
+      129.602107
+    ],
+    "phases": {
+      "prepare": 83
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P15",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 2.736066666666667,
+    "first_ms": 0,
+    "last_ms": 2736.066666666667,
+    "frames": 83,
+    "valid": 83,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      78.994997,
+      129.602107
+    ],
+    "phases": {
+      "prepare": 83
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P15",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 2.736066666666667,
+    "first_ms": 0,
+    "last_ms": 2736.066666666667,
+    "frames": 83,
+    "valid": 83,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      78.994997,
+      129.602107
+    ],
+    "phases": {
+      "prepare": 83
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P15",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 2.736066666666667,
+    "first_ms": 0,
+    "last_ms": 2736.066666666667,
+    "frames": 83,
+    "valid": 83,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      78.994997,
+      129.602107
+    ],
+    "phases": {
+      "prepare": 83
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P15",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 2.736066666666667,
+    "first_ms": 0,
+    "last_ms": 2736.066666666667,
+    "frames": 83,
+    "valid": 83,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      78.994997,
+      129.602107
+    ],
+    "phases": {
+      "prepare": 83
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P16",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.637966666666666,
+    "first_ms": 0,
+    "last_ms": 4637.966666666666,
+    "frames": 140,
+    "valid": 140,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 52,
+    "angles": [
+      43.662378,
+      177.844296
+    ],
+    "phases": {
+      "bottom": 79,
+      "ascent": 6,
+      "ready": 52,
+      "descent": 3
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        0.46713333333333334,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        2.0687333333333333,
+        4.5045,
+        true,
+        "B0_threshold_event_reset"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P16",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.637966666666666,
+    "first_ms": 0,
+    "last_ms": 4637.966666666666,
+    "frames": 140,
+    "valid": 140,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 52,
+    "angles": [
+      43.662378,
+      177.844296
+    ],
+    "phases": {
+      "prepare": 19,
+      "ready": 48,
+      "descent": 6,
+      "bottom": 50,
+      "ascent": 17
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.2355666666666667,
+        4.637966666666666,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P16",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.637966666666666,
+    "first_ms": 0,
+    "last_ms": 4637.966666666666,
+    "frames": 140,
+    "valid": 140,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 52,
+    "angles": [
+      43.662378,
+      177.844296
+    ],
+    "phases": {
+      "prepare": 19,
+      "ready": 48,
+      "descent": 6,
+      "bottom": 50,
+      "ascent": 17
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.2355666666666667,
+        4.637966666666666,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P16",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.637966666666666,
+    "first_ms": 0,
+    "last_ms": 4637.966666666666,
+    "frames": 140,
+    "valid": 140,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 52,
+    "angles": [
+      43.662378,
+      177.844296
+    ],
+    "phases": {
+      "prepare": 17,
+      "ready": 50,
+      "descent": 4,
+      "bottom": 52,
+      "ascent": 17
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.168833333333333,
+        4.6046000000000005,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P16",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.637966666666666,
+    "first_ms": 0,
+    "last_ms": 4637.966666666666,
+    "frames": 140,
+    "valid": 140,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 52,
+    "angles": [
+      43.662378,
+      177.844296
+    ],
+    "phases": {
+      "prepare": 19,
+      "ready": 49,
+      "descent": 6,
+      "bottom": 50,
+      "ascent": 16
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.2355666666666667,
+        4.637966666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P16",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.637966666666666,
+    "first_ms": 0,
+    "last_ms": 4637.966666666666,
+    "frames": 140,
+    "valid": 140,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 52,
+    "angles": [
+      43.662378,
+      177.844296
+    ],
+    "phases": {
+      "prepare": 17,
+      "ready": 51,
+      "descent": 4,
+      "bottom": 52,
+      "ascent": 16
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.168833333333333,
+        4.571233333333334,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P19",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 46,
+    "angles": [
+      54.785719,
+      163.097789
+    ],
+    "phases": {
+      "bottom": 82,
+      "ascent": 8,
+      "ready": 46,
+      "descent": 14
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        1.1678333333333333,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        2.0020000000000002,
+        3.4034,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        4.270933333333334,
+        4.971633333333333,
+        true,
+        "B0_counted_event_at_session_end"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P19",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 46,
+    "angles": [
+      54.785719,
+      163.097789
+    ],
+    "phases": {
+      "prepare": 40,
+      "ready": 51,
+      "descent": 12,
+      "bottom": 35,
+      "ascent": 12
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.168833333333333,
+        3.5702333333333334,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.437766666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P19",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 46,
+    "angles": [
+      54.785719,
+      163.097789
+    ],
+    "phases": {
+      "prepare": 40,
+      "ready": 51,
+      "descent": 12,
+      "bottom": 35,
+      "ascent": 12
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.168833333333333,
+        3.5702333333333334,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.437766666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P19",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 46,
+    "angles": [
+      54.785719,
+      163.097789
+    ],
+    "phases": {
+      "prepare": 38,
+      "ready": 51,
+      "descent": 9,
+      "bottom": 40,
+      "ascent": 12
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.1021,
+        3.5035000000000003,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.371033333333333,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P19",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 46,
+    "angles": [
+      54.785719,
+      163.097789
+    ],
+    "phases": {
+      "prepare": 38,
+      "ready": 54,
+      "descent": 12,
+      "bottom": 35,
+      "ascent": 11
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.168833333333333,
+        3.5368666666666666,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.437766666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P19",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 46,
+    "angles": [
+      54.785719,
+      163.097789
+    ],
+    "phases": {
+      "prepare": 36,
+      "ready": 54,
+      "descent": 9,
+      "bottom": 40,
+      "ascent": 11
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.1021,
+        3.4701333333333335,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.371033333333333,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P21",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      66.053648,
+      162.680823
+    ],
+    "phases": {
+      "bottom": 85,
+      "ascent": 9,
+      "ready": 50,
+      "descent": 6
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        0.6673333333333333,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        2.2022,
+        4.771433333333333,
+        true,
+        "B0_threshold_event_reset"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P21",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      66.053648,
+      162.680823
+    ],
+    "phases": {
+      "prepare": 25,
+      "ready": 48,
+      "descent": 6,
+      "bottom": 48,
+      "ascent": 23
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.3690333333333333,
+        4.938266666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P21",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      66.053648,
+      162.680823
+    ],
+    "phases": {
+      "prepare": 25,
+      "ready": 48,
+      "descent": 6,
+      "bottom": 48,
+      "ascent": 23
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.3690333333333333,
+        4.938266666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P21",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      66.053648,
+      162.680823
+    ],
+    "phases": {
+      "prepare": 23,
+      "ready": 50,
+      "descent": 4,
+      "bottom": 50,
+      "ascent": 23
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.3023000000000002,
+        4.871533333333334,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P21",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      66.053648,
+      162.680823
+    ],
+    "phases": {
+      "prepare": 23,
+      "ready": 51,
+      "descent": 6,
+      "bottom": 48,
+      "ascent": 22
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.3690333333333333,
+        4.9049000000000005,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P21",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 50,
+    "angles": [
+      66.053648,
+      162.680823
+    ],
+    "phases": {
+      "prepare": 21,
+      "ready": 53,
+      "descent": 4,
+      "bottom": 50,
+      "ascent": 22
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        2.3023000000000002,
+        4.838166666666667,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P24",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.170833333333333,
+    "first_ms": 0,
+    "last_ms": 4170.833333333333,
+    "frames": 126,
+    "valid": 126,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      45.833821,
+      173.107849
+    ],
+    "phases": {
+      "ready": 48,
+      "descent": 4,
+      "bottom": 70,
+      "ascent": 4
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.1678333333333333,
+        3.7370666666666668,
+        true,
+        "B0_threshold_event_reset"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P24",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.170833333333333,
+    "first_ms": 0,
+    "last_ms": 4170.833333333333,
+    "frames": 126,
+    "valid": 126,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      45.833821,
+      173.107849
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 44,
+      "descent": 6,
+      "bottom": 54,
+      "ascent": 17
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.3346666666666667,
+        3.9039,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P24",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.170833333333333,
+    "first_ms": 0,
+    "last_ms": 4170.833333333333,
+    "frames": 126,
+    "valid": 126,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      45.833821,
+      173.107849
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 44,
+      "descent": 6,
+      "bottom": 54,
+      "ascent": 17
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.3346666666666667,
+        3.9039,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P24",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.170833333333333,
+    "first_ms": 0,
+    "last_ms": 4170.833333333333,
+    "frames": 126,
+    "valid": 126,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      45.833821,
+      173.107849
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 46,
+      "descent": 4,
+      "bottom": 56,
+      "ascent": 17
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.2679333333333334,
+        3.8371666666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P24",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.170833333333333,
+    "first_ms": 0,
+    "last_ms": 4170.833333333333,
+    "frames": 126,
+    "valid": 126,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      45.833821,
+      173.107849
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 44,
+      "descent": 6,
+      "bottom": 54,
+      "ascent": 17
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.3346666666666667,
+        3.9039,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P24",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.170833333333333,
+    "first_ms": 0,
+    "last_ms": 4170.833333333333,
+    "frames": 126,
+    "valid": 126,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      45.833821,
+      173.107849
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 46,
+      "descent": 4,
+      "bottom": 56,
+      "ascent": 17
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.2679333333333334,
+        3.8371666666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P36",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 3,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 34,
+    "angles": [
+      69.634364,
+      164.847195
+    ],
+    "phases": {
+      "bottom": 102,
+      "ascent": 4,
+      "ready": 34,
+      "descent": 10
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        0.3003,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        0.7674333333333333,
+        2.0353666666666665,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        2.5025,
+        3.8038,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        4.137466666666667,
+        4.971633333333333,
+        true,
+        "B0_counted_event_at_session_end"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P36",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 34,
+    "angles": [
+      69.634364,
+      164.847195
+    ],
+    "phases": {
+      "prepare": 14,
+      "ready": 38,
+      "descent": 18,
+      "bottom": 59,
+      "ascent": 21
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.9342666666666667,
+        2.2022,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.6693333333333333,
+        3.9706333333333332,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.3043000000000005,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P36",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 34,
+    "angles": [
+      69.634364,
+      164.847195
+    ],
+    "phases": {
+      "prepare": 14,
+      "ready": 38,
+      "descent": 18,
+      "bottom": 59,
+      "ascent": 21
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.9342666666666667,
+        2.2022,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.6693333333333333,
+        3.9706333333333332,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.3043000000000005,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P36",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 34,
+    "angles": [
+      69.634364,
+      164.847195
+    ],
+    "phases": {
+      "prepare": 12,
+      "ready": 38,
+      "descent": 12,
+      "bottom": 67,
+      "ascent": 21
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.8675333333333334,
+        2.135466666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.6026000000000002,
+        3.9039,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.237566666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P36",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 34,
+    "angles": [
+      69.634364,
+      164.847195
+    ],
+    "phases": {
+      "prepare": 13,
+      "ready": 39,
+      "descent": 18,
+      "bottom": 59,
+      "ascent": 21
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.9342666666666667,
+        2.2022,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.6693333333333333,
+        3.9706333333333332,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.3043000000000005,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P36",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 34,
+    "angles": [
+      69.634364,
+      164.847195
+    ],
+    "phases": {
+      "prepare": 11,
+      "ready": 39,
+      "descent": 12,
+      "bottom": 67,
+      "ascent": 21
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.8675333333333334,
+        2.135466666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.6026000000000002,
+        3.9039,
+        true,
+        "full_cycle"
+      ],
+      [
+        4.237566666666667,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P38",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 58,
+    "angles": [
+      72.947642,
+      165.550193
+    ],
+    "phases": {
+      "bottom": 75,
+      "ascent": 8,
+      "ready": 58,
+      "descent": 9
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0,
+        0.23356666666666667,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        1.7684333333333333,
+        3.1364666666666667,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        3.5702333333333334,
+        4.871533333333334,
+        true,
+        "B0_threshold_event_reset"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P38",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 58,
+    "angles": [
+      72.947642,
+      165.550193
+    ],
+    "phases": {
+      "prepare": 12,
+      "ready": 59,
+      "descent": 12,
+      "bottom": 46,
+      "ascent": 21
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.9352666666666667,
+        3.3033,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.7370666666666668,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P38",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 58,
+    "angles": [
+      72.947642,
+      165.550193
+    ],
+    "phases": {
+      "prepare": 12,
+      "ready": 59,
+      "descent": 12,
+      "bottom": 46,
+      "ascent": 21
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.9352666666666667,
+        3.3033,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.7370666666666668,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P38",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 58,
+    "angles": [
+      72.947642,
+      165.550193
+    ],
+    "phases": {
+      "prepare": 10,
+      "ready": 60,
+      "descent": 8,
+      "bottom": 50,
+      "ascent": 22
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.8685333333333334,
+        3.2365666666666666,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.6703333333333332,
+        4.971633333333333,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P38",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 58,
+    "angles": [
+      72.947642,
+      165.550193
+    ],
+    "phases": {
+      "prepare": 11,
+      "ready": 61,
+      "descent": 12,
+      "bottom": 46,
+      "ascent": 20
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.9352666666666667,
+        3.2699333333333334,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.7370666666666668,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P38",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 58,
+    "angles": [
+      72.947642,
+      165.550193
+    ],
+    "phases": {
+      "prepare": 9,
+      "ready": 63,
+      "descent": 8,
+      "bottom": 50,
+      "ascent": 20
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.8685333333333334,
+        3.2032000000000003,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.6703333333333332,
+        4.938266666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P42",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      69.696393,
+      164.047691
+    ],
+    "phases": {
+      "ready": 48,
+      "descent": 9,
+      "bottom": 83,
+      "ascent": 10
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.3003,
+        1.9352666666666667,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        2.6693333333333333,
+        4.270933333333334,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        4.971633333333333,
+        4.971633333333333,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P42",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      69.696393,
+      164.047691
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 48,
+      "descent": 12,
+      "bottom": 56,
+      "ascent": 29
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.46713333333333334,
+        2.1021,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.8361666666666667,
+        4.437766666666667,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P42",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      69.696393,
+      164.047691
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 48,
+      "descent": 12,
+      "bottom": 56,
+      "ascent": 29
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.46713333333333334,
+        2.1021,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.8361666666666667,
+        4.437766666666667,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P42",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      69.696393,
+      164.047691
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 50,
+      "descent": 8,
+      "bottom": 60,
+      "ascent": 29
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.40040000000000003,
+        2.0353666666666665,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.769433333333333,
+        4.371033333333333,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P42",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      69.696393,
+      164.047691
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 51,
+      "descent": 12,
+      "bottom": 56,
+      "ascent": 26
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.46713333333333334,
+        2.0353666666666665,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.8361666666666667,
+        4.4044,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P42",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 48,
+    "angles": [
+      69.696393,
+      164.047691
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 53,
+      "descent": 8,
+      "bottom": 60,
+      "ascent": 26
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.40040000000000003,
+        1.9686333333333335,
+        true,
+        "full_cycle"
+      ],
+      [
+        2.769433333333333,
+        4.337666666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P44",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 3.7370666666666668,
+    "first_ms": 0,
+    "last_ms": 3737.0666666666666,
+    "frames": 113,
+    "valid": 113,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 36,
+    "angles": [
+      73.97937,
+      159.297084
+    ],
+    "phases": {
+      "ready": 36,
+      "descent": 7,
+      "bottom": 67,
+      "ascent": 3
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.20020000000000002,
+        1.8685333333333334,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        2.9696333333333333,
+        3.7370666666666668,
+        true,
+        "B0_counted_event_at_session_end"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P44",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 3.7370666666666668,
+    "first_ms": 0,
+    "last_ms": 3737.0666666666666,
+    "frames": 113,
+    "valid": 113,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 36,
+    "angles": [
+      73.97937,
+      159.297084
+    ],
+    "phases": {
+      "prepare": 61,
+      "ready": 33,
+      "descent": 6,
+      "bottom": 13
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        3.1364666666666667,
+        3.7370666666666668,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P44",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 3.7370666666666668,
+    "first_ms": 0,
+    "last_ms": 3737.0666666666666,
+    "frames": 113,
+    "valid": 113,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 36,
+    "angles": [
+      73.97937,
+      159.297084
+    ],
+    "phases": {
+      "prepare": 61,
+      "ready": 33,
+      "descent": 6,
+      "bottom": 13
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        3.1364666666666667,
+        3.7370666666666668,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P44",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 3.7370666666666668,
+    "first_ms": 0,
+    "last_ms": 3737.0666666666666,
+    "frames": 113,
+    "valid": 113,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 36,
+    "angles": [
+      73.97937,
+      159.297084
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 39,
+      "descent": 8,
+      "bottom": 53,
+      "ascent": 10
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.3003,
+        1.9686333333333335,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.069733333333333,
+        3.7370666666666668,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P44",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 3.7370666666666668,
+    "first_ms": 0,
+    "last_ms": 3737.0666666666666,
+    "frames": 113,
+    "valid": 113,
+    "reps": 0,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 36,
+    "angles": [
+      73.97937,
+      159.297084
+    ],
+    "phases": {
+      "prepare": 60,
+      "ready": 34,
+      "descent": 6,
+      "bottom": 13
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        3.1364666666666667,
+        3.7370666666666668,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P44",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 3.7370666666666668,
+    "first_ms": 0,
+    "last_ms": 3737.0666666666666,
+    "frames": 113,
+    "valid": 113,
+    "reps": 1,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 36,
+    "angles": [
+      73.97937,
+      159.297084
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 40,
+      "descent": 8,
+      "bottom": 53,
+      "ascent": 9
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.3003,
+        1.9352666666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.069733333333333,
+        3.7370666666666668,
+        false,
+        "session_ended_before_full_recovery"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P45",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      65.225235,
+      152.105953
+    ],
+    "phases": {
+      "ready": 25,
+      "descent": 20,
+      "ascent": 15,
+      "bottom": 90
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.46713333333333334,
+        4.170833333333333,
+        true,
+        "B0_threshold_event_reset"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P45",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      65.225235,
+      152.105953
+    ],
+    "phases": {
+      "prepare": 134,
+      "ready": 16
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P45",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      65.225235,
+      152.105953
+    ],
+    "phases": {
+      "prepare": 134,
+      "ready": 16
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P45",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      65.225235,
+      152.105953
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 32,
+      "descent": 5,
+      "bottom": 75,
+      "ascent": 35
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.5672333333333334,
+        4.4044,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P45",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      65.225235,
+      152.105953
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 46,
+      "descent": 6,
+      "bottom": 74,
+      "ascent": 19
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.6339666666666667,
+        3.937266666666667,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P45",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 1,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 25,
+    "angles": [
+      65.225235,
+      152.105953
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 48,
+      "descent": 5,
+      "bottom": 75,
+      "ascent": 19
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.5672333333333334,
+        3.8705333333333334,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P50",
+    "method": "B0",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 1,
+    "seconds": 0,
+    "ready": 77,
+    "angles": [
+      64.744892,
+      177.143703
+    ],
+    "phases": {
+      "ready": 77,
+      "descent": 13,
+      "bottom": 55,
+      "ascent": 5
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.8341666666666667,
+        1.8351666666666666,
+        true,
+        "B0_threshold_event_reset"
+      ],
+      [
+        1.8685333333333334,
+        2.0353666666666665,
+        false,
+        "B0_threshold_event_reset"
+      ],
+      [
+        3.036366666666667,
+        4.170833333333333,
+        true,
+        "B0_threshold_event_reset"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P50",
+    "method": "B1",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 77,
+    "angles": [
+      64.744892,
+      177.143703
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 72,
+      "descent": 12,
+      "bottom": 31,
+      "ascent": 30
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.0010000000000001,
+        2.2022,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.2032000000000003,
+        4.437766666666667,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P50",
+    "method": "ours",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 77,
+    "angles": [
+      64.744892,
+      177.143703
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 72,
+      "descent": 12,
+      "bottom": 31,
+      "ascent": 30
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.0010000000000001,
+        2.2022,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.2032000000000003,
+        4.437766666666667,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P50",
+    "method": "fast",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 77,
+    "angles": [
+      64.744892,
+      177.143703
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 74,
+      "descent": 8,
+      "bottom": 35,
+      "ascent": 30
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.9342666666666667,
+        2.135466666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.1364666666666667,
+        4.371033333333333,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P50",
+    "method": "low",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 77,
+    "angles": [
+      64.744892,
+      177.143703
+    ],
+    "phases": {
+      "prepare": 5,
+      "ready": 75,
+      "descent": 12,
+      "bottom": 31,
+      "ascent": 27
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        1.0010000000000001,
+        2.2022,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.2032000000000003,
+        4.337666666666666,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "P50",
+    "method": "both",
+    "exercise": "pushup",
+    "duration": 4.971633333333333,
+    "first_ms": 0,
+    "last_ms": 4971.633333333333,
+    "frames": 150,
+    "valid": 150,
+    "reps": 2,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 77,
+    "angles": [
+      64.744892,
+      177.143703
+    ],
+    "phases": {
+      "prepare": 3,
+      "ready": 77,
+      "descent": 8,
+      "bottom": 35,
+      "ascent": 27
+    },
+    "reasons": {},
+    "total": {
+      "held": 0,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [
+      [
+        0.9342666666666667,
+        2.135466666666667,
+        true,
+        "full_cycle"
+      ],
+      [
+        3.1364666666666667,
+        4.270933333333334,
+        true,
+        "full_cycle"
+      ]
+    ],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "H01",
+    "method": "ours",
+    "exercise": "plank",
+    "duration": 3.970259661835749,
+    "first_ms": 0,
+    "last_ms": 3970.259661835749,
+    "frames": 120,
+    "valid": 120,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0.601,
+    "ready": 0,
+    "angles": [
+      22.252251,
+      54.219158
+    ],
+    "phases": {
+      "invalid_hold": 101,
+      "hold": 19
+    },
+    "reasons": {},
+    "total": {
+      "held": 0.6005434782608696,
+      "quality": 0,
+      "hip": 3.036080917874396,
+      "knee": 0,
+      "waiting": 0.3336352657004831
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "H02",
+    "method": "ours",
+    "exercise": "plank",
+    "duration": 3.7370666666666668,
+    "first_ms": 500.50000000000006,
+    "last_ms": 4237.566666666667,
+    "frames": 113,
+    "valid": 113,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 1.802,
+    "ready": 0,
+    "angles": [
+      68.440066,
+      82.757543
+    ],
+    "phases": {
+      "prepare": 9,
+      "hold": 56,
+      "invalid_hold": 48
+    },
+    "reasons": {},
+    "total": {
+      "held": 1.8018,
+      "quality": 0,
+      "hip": 1.3013000000000003,
+      "knee": 0,
+      "waiting": 0.6339666666666663
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "H03",
+    "method": "ours",
+    "exercise": "plank",
+    "duration": 2.5358666666666667,
+    "first_ms": 0,
+    "last_ms": 2535.866666666667,
+    "frames": 77,
+    "valid": 77,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 2.236,
+    "ready": 0,
+    "angles": [
+      68.92521,
+      77.950166
+    ],
+    "phases": {
+      "prepare": 9,
+      "hold": 68
+    },
+    "reasons": {},
+    "total": {
+      "held": 2.2355666666666667,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0.3003
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "H04",
+    "method": "ours",
+    "exercise": "plank",
+    "duration": 3.3366666666666664,
+    "first_ms": 500.50000000000006,
+    "last_ms": 3837.1666666666665,
+    "frames": 101,
+    "valid": 101,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 2.736,
+    "ready": 0,
+    "angles": [
+      71.277943,
+      81.531591
+    ],
+    "phases": {
+      "invalid_hold": 18,
+      "hold": 83
+    },
+    "reasons": {},
+    "total": {
+      "held": 2.7360666666666664,
+      "quality": 0,
+      "hip": 0.26693333333333324,
+      "knee": 0,
+      "waiting": 0.33366666666666667
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "H05",
+    "method": "ours",
+    "exercise": "plank",
+    "duration": 29.48,
+    "first_ms": 520,
+    "last_ms": 30000,
+    "frames": 738,
+    "valid": 738,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 29.16,
+    "ready": 0,
+    "angles": [
+      76.144079,
+      96.497652
+    ],
+    "phases": {
+      "prepare": 8,
+      "hold": 730
+    },
+    "reasons": {},
+    "total": {
+      "held": 29.16,
+      "quality": 0,
+      "hip": 0,
+      "knee": 0,
+      "waiting": 0.32
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "H06",
+    "method": "ours",
+    "exercise": "plank",
+    "duration": 5.9726333333333335,
+    "first_ms": 0,
+    "last_ms": 5972.633333333333,
+    "frames": 180,
+    "valid": 179,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 0,
+    "ready": 0,
+    "angles": [
+      81.905796,
+      98.770631
+    ],
+    "phases": {
+      "invalid_hold": 179,
+      "unassessable": 1
+    },
+    "reasons": {
+      "\u5c1a\u672a\u68c0\u6d4b\u5230\u5b8c\u6574\u4eba\u4f53\uff0c\u8bf7\u8c03\u6574\u8ddd\u79bb\u5e76\u4fdd\u6301\u5168\u8eab\u5165\u955c": 1
+    },
+    "total": {
+      "held": 0,
+      "quality": 0.033366666666666656,
+      "hip": 5.939266666666667,
+      "knee": 0,
+      "waiting": 0
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  },
+  {
+    "id": "H07",
+    "method": "ours",
+    "exercise": "plank",
+    "duration": 4.5,
+    "first_ms": 15500,
+    "last_ms": 20000,
+    "frames": 136,
+    "valid": 136,
+    "reps": 0,
+    "partial": 0,
+    "seconds": 3.1,
+    "ready": 0,
+    "angles": [
+      69.524107,
+      91.227501
+    ],
+    "phases": {
+      "prepare": 9,
+      "hold": 95,
+      "invalid_hold": 32
+    },
+    "reasons": {},
+    "total": {
+      "held": 3.1,
+      "quality": 0,
+      "hip": 0.7666666666666679,
+      "knee": 0,
+      "waiting": 0.6333333333333322
+    },
+    "cycles": [],
+    "version": "fitmirror-local-js-1.1.0-provisional",
+    "rules": "rules-1.2-provisional"
+  }
+]

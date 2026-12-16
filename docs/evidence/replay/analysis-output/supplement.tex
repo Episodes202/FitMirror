@@ -1,0 +1,147 @@
+% !TeX program = xelatex
+\documentclass[fontset=fandol,UTF8,zihao=-4,a4paper]{ctexart}
+\usepackage[margin=21mm,top=23mm,bottom=22mm,headheight=17pt]{geometry}
+\usepackage{booktabs,tabularx,amsmath,graphicx,xcolor,fancyhdr,hyperref}
+\definecolor{green}{HTML}{08776A}
+\definecolor{ink}{HTML}{123739}
+\definecolor{gray}{HTML}{50686E}
+\hypersetup{colorlinks=true,urlcolor=green,pdftitle={FitMirror 三类动作公开视频回放与误差分析},pdfauthor={人工智能应用实践课程第八组}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{green}\textbf{FitMirror}\quad 人工智能应用实践}
+\fancyhead[R]{\small\color{gray}第八组\quad 结题报告补充实验}
+\fancyfoot[L]{\small\color{gray}2026 年 12 月 16 日\qquad 三类动作公开视频回放}
+\fancyfoot[R]{\color{green}\sffamily\thepage}
+\setlength{\parskip}{3.5pt}\renewcommand{\arraystretch}{1.26}
+\newcommand{\heading}[2]{\phantomsection\pdfbookmark[1]{#2}{s#1}\noindent{\Large\sffamily\bfseries\color{green}#1}\quad{\LARGE\heiti\color{ink}#2}\par\vspace{2mm}}
+\newcommand{\parthead}[1]{\par\vspace{2mm}\noindent{\large\heiti\color{green}#1}\par\nobreak}
+\newcommand{\smallnote}[1]{\noindent{\small\color{gray}#1\par}}
+\newcommand{\capline}[1]{\noindent{\small\heiti\color{ink}#1}\par\nobreak}
+\newcommand{\plot}[2]{\par\noindent\makebox[\linewidth][c]{\includegraphics[width=#2\linewidth]{figures/#1.png}}\par\nobreak}
+\begin{document}
+\heading{01}{公开真人视频中的深蹲计数}
+\parthead{深蹲视频与裁判记录}
+用公开数据集 CFRep 的全部 22 段深蹲视频检查系统。裁判按动作深度和站立伸展情况逐次判定有效性。270 次尝试中有 205 次合格。系统支持的侧面与正面共 15 段，含 182 次尝试、150 次合格。另有 7 段斜拍，统一按侧面处理，作为额外测试。
+
+本组用固定版本的 MediaPipe Pose Lite 从 13,105 帧原视频重新提取关键点。各算法共享同一输入，在电脑上运行小程序的 JavaScript 分析引擎。仅评测时读取裁判标签。未使用个人校准或原数据集附带的关键点。全部片段均有可用帧，含零次预测的片段也保留。
+
+\parthead{主指标与结果}
+对第 $i$ 段视频，把系统完整与半程记录之和记为 $\hat a_i$，把裁判合格与无效动作之和记为 $a_i$。用 $\mathrm{MAE}=\frac{1}{n}\sum_i|\hat a_i-a_i|$ 衡量每段相差几次。完整方法在支持机位共记录 110 次，其中 97 次完整、13 次半程，净少 72 次。
+
+\capline{表 1　完整方法逐机位表现。误差和一致数按段统计，帧占比另按帧汇总}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+机位 & 段数 & 标注尝试 & 系统尝试 & 整段一致 & MAE（次）\\\midrule
+侧面 & 8 & 96 & 79 & 5/8 & 2.125\\
+正面 & 7 & 86 & 31 & 0/7 & 7.857\\
+支持机位合计 & 15 & 182 & 110 & 5/15 & 4.800\\\midrule
+斜向（单列） & 7 & 88 & 50 & 0/7 & 5.429\\
+\bottomrule
+\end{tabularx}
+\smallnote{侧面可用帧 4,415/4,651（94.9\%），正面 3,002/4,172（72.0\%），斜向 3,410/4,282（79.6\%）。}
+\plot{errors}{.95}
+\capline{图 1　支持机位的逐段计数。S 为侧面，F 为正面，圆与叉重合表示数量相等。}
+\smallnote{15 段中有 10 段少计。正面贡献了 72 次绝对误差中的 55 次。S02、S03 和 S05 合计贡献侧面全部 17 次绝对误差。各片段可能来自相同参与者，不能当作 15 名独立被试。}
+
+\clearpage
+\heading{02}{计数、阶段和裁判结论怎样分开看}
+\parthead{可用帧很多，为什么一次也没有计入}
+正面片段 F05 有 522 帧，485 帧通过质量检查，占 92.9\%。引擎根据骨盆相对站立参考点的高度变化和躯干长度计算正面特征。默认准备条件要求该数值连续至少 0.16 秒达到 162。在每秒 30 帧下，通常需要连续 6 个采样点。
+
+\plot{F05}{.98}
+\capline{图 2　F05 的正面特征。橙点表示达到门槛，起始两个点接近重合。缺口为无效帧。}
+全片仅在 0.00、0.10 和 6.40 秒达到门槛，最长连续 1 帧。485 个有效帧均停在准备阶段，12 次尝试均未计入。正面特征来自二维投影，不能把 162 直接理解为实测膝角。F06 也录得零次，但只有 162/562 帧可用，其中有 247 帧未检测到完整人体，另有 92 帧未通过关节可见度检查。两段应分别排查起始条件和跟踪质量。
+
+\parthead{起落次数完全一致，也可能与裁判判断不同}
+侧面片段 S08 的 13 次尝试中，系统记录 11 次完整与 2 次半程，裁判给出 7 次合格与 6 次无效。完整周期要求完成阶段转换，裁判还要检查髋部是否低于膝部、起身是否充分伸展。以系统完整次数和裁判合格数对照，15 段中 5 段完全一致，平均绝对差为 4.20 次。
+
+\capline{表 2　按时间交并比至少 0.50 匹配的 102 对周期，另列未匹配的标注}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+裁判标签 & 系统完整 & 系统半程 & 未匹配标注 & 合计\\\midrule
+合格 & 84 & 8 & 58 & 150\\
+无效 & 9 & 1 & 22 & 32\\
+\bottomrule
+\end{tabularx}
+另有 8 个系统区间没有匹配。放宽交并比到 0.30，配对数由 102 增至 105。单纯放宽时间匹配条件只能多对齐少数周期。未配对可能来自漏计、周期合并或时间边界差异，不能全部认定为漏检。表中仅比较周期匹配与裁判判定。
+
+\clearpage
+\renewcommand{\arraystretch}{1.12}
+\setlength{\parskip}{2.4pt}
+\heading{03}{算法对照与参数敏感性}
+\parthead{合成回放中的优势没有在这批视频上重现}
+在 15 段侧面和正面视频上，固定阈值法的平均绝对误差比完整方法低 3.00 次。前者达到底部门槛即计入，后者还需持续满足多个阶段条件。先前合成中断场景验证了等待回程的作用，真人片段则暴露出严格确认带来的漏计风险。
+
+\capline{表 3　所有行共享输入。下方三行在查看误差之后试算，与原始结果分开报告}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+方法 & 整段一致 & 相差至多一次 & MAE（次） & 配对周期数\\\midrule
+固定阈值 B0 & 6/15 & 10/15 & 1.80 & 131\\
+阶段法 B1 & 5/15 & 5/15 & 4.80 & 102\\
+完整方法（原版） & 5/15 & 5/15 & 4.80 & 102\\\midrule
+准备门槛由 162 降至 158 & 6/15 & 7/15 & 3.87 & 114\\
+确认时长由 0.16 降至 0.08 秒 & 5/15 & 6/15 & 3.87 & 114\\
+同时调整两项 & 6/15 & 8/15 & 3.07 & 125\\
+\bottomrule
+\end{tabularx}
+\plot{comparison}{.86}
+\capline{图 3　逐机位比较每段平均绝对误差，越低越好。斜向未计入表 3。}
+同时调整两项后，绝对误差总和从 72 降至 46，低于原版，仍高于 B0 的 27。F05 和 F06 仍未计入，S06 从完全一致变为多计一次。以上是同批数据上的探索，未改动发布版本，后续需用未参与选参的片段复查。
+
+\parthead{数据核查与复现}
+\smallnote{逐次标签、二进制标签和 CSV 一致。D04、S05 的附加汇总各多 1 次，采用逐次标签。5 段出现标注间隙或重叠，保留原边界。剔除其中 4 段支持机位视频后，另 11 段配对 85/133。本节统计限于这批深蹲视频。}
+\smallnote{来源为 \href{https://github.com/lc-leonardo/CFRep/tree/38094763b71f57945ca4e409f241892d15c4a32c}{Alves 等，CFRep（3809476）}。代码为 \href{https://github.com/Episodes202/FitMirror/tree/9c2cade7854dbe1541f94e4fa85fa291a1069f16}{FitMirror（9c2cade）}。每秒 30 帧，长边最多 960 像素。一对一匹配先最大化配对数，再最大化总交并比。}
+\clearpage
+\heading{04}{俯卧撑的完整起落与漏计}
+\parthead{先看画面，再对照系统计数}
+Abdillah 的 \href{https://www.kaggle.com/datasets/hasyimabdillah/workoutfitness-video}{Workout/Exercises Video}（Kaggle v5，CC BY-NC-SA 4.0） 只提供动作类别。用 AI 查看抽帧画面，从 56 段俯卧撑中选出 20 段单人、侧面或近侧面、双脚支撑且可判断起落的短片。其余 36 段含变式、遮挡、切镜或机位不适，未纳入计数。选择过程没有使用系统计数。
+
+每隔约 0.25 秒复核一次画面。从高位下落并回到高位记 1 次，首尾截断的半程不计。保留只有下降过程的 P15。回放前固定参考次数，系统输出取完整次数。本节只比较完整起落次数，不据此推断动作规范性。
+
+\capline{表 4　20 段合计参考 30 次。误差按段计算，最后三行为同批数据上的探索}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+方法 & 计数 & 一致段数 & 少计段数 & 多计段数 & MAE（次）\\\midrule
+固定阈值 B0 & 31 & 10 & 3 & 7 & 0.65\\
+阶段法 B1 & 17 & 11 & 9 & 0 & 0.65\\
+完整方法（原版） & 17 & 11 & 9 & 0 & 0.65\\\midrule
+准备肘角由 $150^\circ$ 降至 $147^\circ$ & 19 & 13 & 7 & 0 & 0.55\\
+确认由 0.16 缩至 0.08 秒 & 23 & 16 & 4 & 0 & 0.35\\
+同时调整两项 & 23 & 16 & 4 & 0 & 0.35\\
+\bottomrule
+\end{tabularx}
+\plot{video-pushup}{1}
+\capline{图 4　逐段完整起落次数。圆与叉重合表示缩短确认时间后计数不变。}
+\parthead{为什么总数接近，逐段误差却相同？}
+B0 在 7 段多计、3 段少计，正负误差相抵后总数只多 1 次。原版在 9 段少计，合计少 13 次。两种方法逐段绝对误差之和都是 13 次。
+
+原版有 2,350/2,862 帧通过质量检查。P01 至 P03 有 449/450 帧触发裁切提示，三段共少计 6 次。P16 的 140 帧均通过，但视频结束时尚未确认完整回程。缩短确认时间后，P16 等 5 段恢复一致，前三段仍为零。两类问题需要分别检查。
+
+\smallnote{P04 开头接近下降起点。若少认一次，原版 MAE 为 0.60 次，缩短确认时间后为 0.30 次。试算没有改动发布版本，需用新片段验证。}
+
+\clearpage
+\heading{05}{平板支撑的可见时长与有效计时}
+\parthead{计时从哪一帧开始？}
+从同一数据集的 7 段平板支撑视频中各选一个连续侧面区间，避开切镜、跪地和明显遮挡。AI 先按画面确定支撑区间，再逐段重置分析引擎。可见时长取入选首尾帧时间戳之差，以帧序号和视频标称帧率换算。
+
+原版要求关键点可用、髋部相对肩踝连线的偏移绝对值不超过 0.065、膝角至少 $150^\circ$。初始稳定确认需 0.30 秒。仅在保持状态下累计连续有效帧间隔。画面可见支撑不保证每帧都符合姿态规则，因此下表衡量计时差异，无法判定姿态对错。
+
+\capline{表 5　每个区间的计时结果。累计占比为系统计时除以可见时长}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+片段及选取依据 & 可见（秒） & 计入（秒） & 差额（秒） & 累计占比\\\midrule
+H01　镜头绕行前 & 3.97 & 0.60 & 3.37 & 15.1\%\\
+H02　跪地之前 & 3.74 & 1.80 & 1.94 & 48.2\%\\
+H03　屋顶侧面 & 2.54 & 2.24 & 0.30 & 88.2\%\\
+H04　画面切换后 & 3.34 & 2.74 & 0.60 & 82.0\%\\
+H05　倒计时长镜头 & 29.48 & 29.16 & 0.32 & 98.9\%\\
+H06　镜头拉近前 & 5.97 & 0.00 & 5.97 & 0.0\%\\
+H07　两次切镜之间 & 4.50 & 3.10 & 1.40 & 68.9\%\\\midrule
+合计（按未舍入值计算） & 53.53 & 39.63 & 13.90 & 74.0\%\\
+\bottomrule
+\end{tabularx}
+\plot{video-plank}{.94}
+\capline{图 5　每段可见时间的去向。右侧数字为累计占比。膝角单独超限为 0 秒。}
+\parthead{13.90 秒差额中，11.31 秒对应髋部偏移超限}
+按帧间隔结束时的状态归类，其余差额来自等待确认约 2.55 秒和画面质量检查约 0.03 秒。H06 共有 179/180 帧可用，仍有 5.94 秒髋部偏移超限。仅凭二维画面无法区分实际姿态、拍摄投影与关键点误差的影响。
+
+\smallnote{H05 占总可见时长的 55.1\%。若每段等权，平均累计占比为 57.3\%。去掉 H05 后，另六段合并为 43.5\%。片段可能含相同人物或场景，不能解释为七名独立受试者。}\end{document}

@@ -54,7 +54,7 @@ def expected(exercise, view, scenario):
         "reps": 0 if exercise == "plank" else 4 if scenario == "interruption" else 5,
         "partial_reps": 2 if scenario == "mixed" and exercise != "plank" else 0,
         "posture_labels": labels,
-        "expected_basis": "手工构造的关键点几何和情景定义，不是人工标注的真人视频",
+        "expected_basis": "预期结果由合成关键点的几何关系和情景定义确定",
     }
 
 

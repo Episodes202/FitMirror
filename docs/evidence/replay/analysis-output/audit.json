@@ -1,0 +1,47 @@
+{
+  "fitmirror_commit": "9c2cade7854dbe1541f94e4fa85fa291a1069f16",
+  "source_commit": "38094763b71f57945ca4e409f241892d15c4a32c",
+  "n_input_videos": 22,
+  "n_total_frames": 13105,
+  "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+  "mediapipe": "0.10.21",
+  "opencv": "4.11.0",
+  "python": "3.12.6",
+  "node": "v24.24.0",
+  "js_method": "fitmirror-local-js-1.1.0-provisional",
+  "js_rules": "rules-1.2-provisional",
+  "metadata_conflicts": {
+    "D04": {
+      "rep_labels": 5,
+      "metadata": 6
+    },
+    "S05": {
+      "rep_labels": 11,
+      "metadata": 12
+    }
+  },
+  "gaps_frames": {
+    "D07": [
+      -50
+    ],
+    "F02": [
+      2
+    ],
+    "F04": [
+      60
+    ],
+    "F05": [
+      -1
+    ],
+    "S02": [
+      -2
+    ]
+  },
+  "invalid_frame_reasons": {
+    "尚未检测到完整人体，请调整距离并保持全身入镜": 1061,
+    "侧面角度偏离过大，请侧身对准摄像头": 372,
+    "人体过小或关键点重叠，请调整距离": 222,
+    "关节可见度不足": 481,
+    "请正对摄像头，正面机位需要左右髋清晰可见": 142
+  }
+}

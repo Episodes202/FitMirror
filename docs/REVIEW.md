@@ -15,11 +15,11 @@
 | 采集文件 | 单次删除和清空时清理应用目录，备份排除采集元数据，服务端拒收此类字段 | [客户端用例](../MiniProgram/tests/capture-mode.test.js) |
 | 临时库占用 | 事务提交或回滚后马上关闭连接 | [资源释放测试](../Server/tests/test_review.py) |
 | 对照样本隐私 | 公开插画输入，重新计算 ONNX 和 MediaPipe 输出 | [生成脚本](../tests/pose-onnx/export_reference.py) |
-| 多标签判定 | 同时命中多个标签记录为 multiple，不再读取采集者标签做选择。训练目标差值与正式人工误差分别报告 | [标定诊断](../tools/threshold-calibration/evaluate_captures.py) |
+| 多标签判定 | 同时命中多个标签记录为 multiple，不再读取采集者标签做选择。训练目标差值与参考次数误差分别报告 | [标定诊断](../tools/threshold-calibration/evaluate_captures.py) |
 | 可读性 | 业务 JS 采用 Prettier 3.5.3，Python 使用 Ruff 0.11.12、100 列、Python 3.12。生成文件单独管理 | [格式配置](../.prettierrc.json) |
 
 ## 范围与限制
 
 - JS 版本为 fitmirror-local-js-1.1.0-provisional，Python 为 fitmirror-1.0.0-provisional，规则版本为 rules-1.2-provisional。固定输入的逐帧差异范围在 [parity.test.js](../tests/local-analysis/parity.test.js) 中显式检查。
-- 标定脚本接受 MediaPipe 采集文件。正式评测需单独的逐片标注清单和对象格式输入，详见[评测协议](EVALUATION.md)。原始个人样本不要放入 Git。
-- 单人固定机位是工作前提。体态提示未经专业审核。校准增益、跨人表现和跨设备时延需要独立验证。
+- 标定脚本接受 MediaPipe 采集文件。正式评测需逐片参考清单和对象格式输入，详见[评测协议](EVALUATION.md)。原始个人样本不要放入 Git。
+- 单人固定机位是工作前提。体态提示未经专业审核。参数试算的适用范围见[实验说明](evidence/replay/)。

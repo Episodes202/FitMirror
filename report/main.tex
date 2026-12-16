@@ -1,5 +1,6 @@
 % !TeX program = xelatex
 % Use XeLaTeX twice. Define \UseFandol for a non-Windows installation.
+\def\UseFandol{1}
 \ifdefined\UseFandol\PassOptionsToClass{fontset=fandol}{ctexart}\else\PassOptionsToClass{fontset=windows}{ctexart}\fi
 \documentclass[UTF8,zihao=-4,a4paper]{ctexart}
 \usepackage[margin=23mm,top=24mm,bottom=24mm,headheight=18pt,headsep=7mm,footskip=12mm]{geometry}
@@ -35,19 +36,19 @@
 \noindent{\Huge\sffamily\bfseries\color{ink}FitMirror}\par
 \noindent{\LARGE\heiti\color{ink}手机端健身动作计数与姿态反馈}\par
 \noindent{\large\color{subtle}系统设计、工程验证与误差分析\hfill 结题报告}\par\vspace{6mm}
-\noindent\includegraphics[width=\linewidth]{../docs/assets/fitmirror-banner.png}
+\noindent\includegraphics[width=\linewidth]{figures/fitmirror-banner.png}
 \parthead{摘要}
 一次深蹲到达最低点后，如果人体离开画面，系统还能否计为一次完整动作？本项目用微信小程序处理深蹲、俯卧撑和平板支撑。预训练模型定位身体，端侧程序检查关键点质量，识别动作阶段，将完整次数、有效时长与姿态提示分别记录。系统默认在本机生成可复查的训练报告。
 
-我们用 24 个合成场景对照 8 种方法。在 18 个动态场景中，固定阈值法有 15 个场景计数完全一致，阶段法有 18 个。三个差异均来自跟踪中断。历史 MM-Fit 骨架回放中，俯卧撑的整组计数一致数由 5 组提高到 18 组，但符合入画条件的 43 组里仍有 25 组计数不一致。本报告区分软件回归、合成实验与历史标定记录，不给出独立真人准确率或跨设备性能结论。
+在 18 个合成动态场景中，阶段法计数全部符合预期。公开真人视频回放中，15 段支持机位的深蹲与裁判标注平均相差 4.80 次，正面漏计更明显。另用 AI 复核 20 段俯卧撑和 7 个平板支撑区间。俯卧撑每段平均相差 0.65 次，平板支撑可见 53.53 秒，系统计入 39.63 秒。髋部偏移超限对应大部分计时差额。
 
 \noindent\textbf{关键词}\quad 端侧姿态估计\quad 动作计数\quad 状态机\quad 动态时间规整\quad 误差分析
 \vfill
 \noindent\begin{minipage}[c]{.78\linewidth}
-\textbf{项目代码、演示与实验记录}\par
+\textbf{项目代码与演示}\par
 \Repo\par
 {\small\color{subtle}公开版按组署名。封面为项目插画。}
-\end{minipage}\hfill\begin{minipage}[c]{.16\linewidth}\includegraphics[width=\linewidth]{../docs/assets/repository.png}\end{minipage}
+\end{minipage}\hfill\begin{minipage}[c]{.16\linewidth}\includegraphics[width=\linewidth]{figures/repository.png}\end{minipage}
 
 \topic{01}{问题定义与项目边界}
 \parthead{训练记录需要回答两个不同的问题}
@@ -69,10 +70,10 @@
 \parthead{现有方法与本组工作}
 BlazePose 讨论了移动端实时人体定位及 33 点表示方式\cite{pose}。FitMirror 复用预训练权重，不训练新的姿态网络。本组将姿态估计接入微信小程序，完成模型加载、端侧跟踪和特征计算，并把连续关节序列转为周期、姿态证据与复测指标。
 
-与只观察次数的实验相比，动作质量还需要独立的姿态标签。MM-Fit 提供多传感器运动记录\cite{mmfit}，项目采用其中的二维骨架与组级计数。EC3D 包含多种动作及偏差类别\cite{ec3d}，用于观察规则对标定数据的响应。两者的数据来源、采集方式和标注粒度不同，因此不合并成一个准确率。
+计数和姿态提示采用不同的评价指标。MM-Fit 提供多传感器运动记录\cite{mmfit}，项目采用其中的二维骨架与组级计数。EC3D 包含多种动作及偏差类别\cite{ec3d}，用于观察规则对标定数据的响应。两者的数据来源、采集方式和统计单位不同，因此不合并成一个准确率。
 
 \parthead{评价边界}
-文中“完整”描述周期是否闭合，“可评价”描述帧质量是否合格，“触发提示”描述工程规则的判断。三者分别计量。提示供用户复盘，规则仍处于试行状态，尚未经过专业人员逐条审核。
+文中“完整”描述周期是否闭合，“可评价”描述帧质量是否合格，“触发提示”描述工程规则的判断。三者分别计量。姿态提示用于训练复盘，规则仍处于试行阶段。
 
 \topic{02}{系统架构与工程实现}
 \parthead{端侧主路径与可选服务}
@@ -135,7 +136,7 @@ BlazePose 讨论了移动端实时人体定位及 33 点表示方式\cite{pose}�
 
 \topic{05}{验证设计与指标}
 \parthead{按输入来源区分证据}
-合成场景可控制关节轨迹和失踪时刻，适合复现软件边界。公开数据集骨架包含真实参与者的动作变化，适合分析调参前后的响应。手机录屏只能说明指定场景中的运行过程。训练反馈是否改善动作，仍需同一参与者、同一机位、同一版本的独立复测。
+合成场景可控制关节轨迹和失踪时刻，适合复现软件边界。公开数据集骨架包含真实参与者的动作变化，适合分析调参前后的响应。公开视频可用于检查从画面到训练记录的完整流程。训练反馈是否改善动作，仍需同一参与者、同一机位、同一版本的独立复测。
 
 \fc{表 3　证据来源、计量单位与可支持的判断}
 \noindent\begin{tabularx}{\linewidth}{@{}L{31mm}L{35mm}Y@{}}
@@ -145,19 +146,19 @@ BlazePose 讨论了移动端实时人体定位及 33 点表示方式\cite{pose}�
 固定跨语言样本 & 74,080 帧 & 在约定容差内比较端侧实现和 Python 参考输出。\\
 MM-Fit 历史记录 & 每组标注次数 & 分析俯卧撑漏计，区分入画失败与有效组计数差异。\\
 EC3D 历史记录 & 投影序列与标签 & 观察规则调整对目标命中与误报的同时影响。\\
-既有真机演示 & 单个侧面深蹲片段 & 复核一次操作和报告读数，不外推设备或人群。\\
+公开视频回放 & 22 段深蹲、20 段俯卧撑及 7 个支撑区间 & 深蹲对照裁判标注。俯卧撑与平板支撑用 AI 复核画面，分别分析次数与计时。\\
 \bottomrule
 \end{tabularx}
 
 \parthead{计数与姿态分别评价}
-设动态片段全集为 $C$，有数值输出的子集为 $V$，真值与预测分别记为 $r_i,\hat r_i$。整组完全一致率与平均绝对误差分别定义为
+设动态片段全集为 $C$，有数值输出的子集为 $V$，参考次数与预测次数分别记为 $r_i,\hat r_i$。整组完全一致率与平均绝对误差分别定义为
 \[
  A=\frac{\sum_{i\in V}\mathbf{1}(\hat r_i=r_i)}{|C|},\qquad
  \mathrm{MAE}=\frac{\sum_{i\in V}|\hat r_i-r_i|}{|V|}.
 \]
 无输出片段计入一致率分母，同时报告 MAE 的有效样本数。平板支撑按有效保持秒数计算绝对误差。可评价覆盖率等于有效帧数除以总帧数，不能代替计数一致率。
 
-正式姿态评价以人工动作周期或平板时间窗为单位。实现按区间交并比至少 0.50 做一对一匹配，先最大化匹配数，再最大化总交并比。逐标签计算 $F_1=2TP/(2TP+FP+FN)$。八类同权平均，分母为零的类别保持未定义。当前知识库扩展了躯干与小腿夹角差、站距过宽两项，二者另行分析。平板时长不足单列为任务提示。
+姿态评价模块以动作周期或平板支撑时间窗为单位。实现按区间交并比至少 0.50 做一对一匹配，先最大化匹配数，再最大化总交并比。逐标签计算 $F_1=2TP/(2TP+FP+FN)$。八类同权平均，分母为零的类别保持未定义。当前知识库扩展了躯干与小腿夹角差、站距过宽两项，二者另行分析。平板时长不足单列为任务提示。
 
 \topic{06}{合成对照与消融结果}
 \parthead{同一输入上的 192 个对照组合}
@@ -180,7 +181,7 @@ EC3D 历史记录 & 投影序列与标签 & 观察规则调整对目标命中与
 第三个周期到达底部后，输入连续缺失 16 帧。B0 已在越过门槛时计入一次，无法根据后续中断撤销。B1 等待恢复起点，中断的周期无法闭合。固定阈值法在三个场景各多计一次，B0 在 18 个场景的计数 MAE 为 $3/18=0.167$ 次，B1、B2 与完整方法均为 0。
 
 \parthead{哪些改进尚不能由计数证明}
-移除平滑、DTW、校准或分项特征后，计数一致数仍为 18。合成输入使用通用参数，因此无法检验个人校准。平板偏差场景中，去掉平滑后有效时间由 6.60 秒变为 6.30 秒，去掉分项特征后姿态提示消失而时长任务保留。没有独立时间真值时，不能判定哪项时长更准确。
+移除平滑、DTW、校准或分项特征后，计数一致数仍为 18。合成输入使用通用参数，因此无法检验个人校准。平板偏差场景中，去掉平滑后有效时间由 6.60 秒变为 6.30 秒，去掉分项特征后姿态提示消失而时长任务保留。两次输出相差 0.30 秒，反映了平滑对计时的影响。
 
 \topic{07}{公开骨架上的误差分析与迭代}
 \parthead{俯卧撑的回程门槛}
@@ -202,14 +203,154 @@ EC3D 历史记录 & 投影序列与标签 & 观察规则调整对目标命中与
 \parthead{宽站距对膝内移判断的干扰}
 EC3D 正面投影中，站距较宽的样本也可能触发膝内移规则。加入站距判断后，该类样本触发膝内移提示的数量由 9/23 降为 0/23，膝内移目标类仍命中 23/23。侧面深度不足的目标命中则只有 30/63。样本曾用于阈值选择，且多视角投影存在相关性，这些结果只能用来分析规则行为。
 
-\topic{08}{系统验证与工程复查}
+\clearpage
+\begingroup
+\definecolor{green}{HTML}{08776A}
+\definecolor{gray}{HTML}{50686E}
+\setlength{\parskip}{3pt}\renewcommand{\arraystretch}{1.22}
+\renewcommand{\parthead}[1]{\par\vspace{2mm}\noindent{\large\heiti\color{green}#1}\par\nobreak}
+\newcommand{\heading}[2]{\phantomsection\pdfbookmark[1]{#2}{s#1}\noindent{\Large\sffamily\bfseries\color{green}#1}\quad{\LARGE\heiti\color{ink}#2}\par\vspace{2mm}}
+\newcommand{\smallnote}[1]{\noindent{\small\color{gray}#1\par}}
+\newcommand{\capline}[1]{\noindent{\small\heiti\color{ink}#1}\par\nobreak}
+\newcommand{\plot}[2]{\par\noindent\makebox[\linewidth][c]{\includegraphics[width=#2\linewidth]{figures/#1.png}}\par\nobreak}
+
+\heading{08}{公开真人视频中的深蹲计数}
+\parthead{深蹲视频与裁判记录}
+用公开数据集 CFRep\cite{cfrep} 的全部 22 段深蹲视频检查系统。裁判按动作深度和站立伸展情况逐次判定有效性。270 次尝试中有 205 次合格。系统支持的侧面与正面共 15 段，含 182 次尝试、150 次合格。另有 7 段斜拍，统一按侧面处理，作为额外测试。
+
+本组用固定版本的 MediaPipe Pose Lite 从 13,105 帧原视频重新提取关键点。各算法共享同一输入，在电脑上运行小程序的 JavaScript 分析引擎。仅评测时读取裁判标签。未使用个人校准或原数据集附带的关键点。全部片段均有可用帧，含零次预测的片段也保留。
+
+\parthead{主指标与结果}
+对第 $i$ 段视频，把系统完整与半程记录之和记为 $\hat a_i$，把裁判合格与无效动作之和记为 $a_i$。用 $\mathrm{MAE}=\frac{1}{n}\sum_i|\hat a_i-a_i|$ 衡量每段相差几次。完整方法在支持机位共记录 110 次，其中 97 次完整、13 次半程，净少 72 次。
+
+\capline{表 6　完整方法逐机位表现。误差和一致数按段统计，帧占比另按帧汇总}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+机位 & 段数 & 标注尝试 & 系统尝试 & 整段一致 & MAE（次）\\\midrule
+侧面 & 8 & 96 & 79 & 5/8 & 2.125\\
+正面 & 7 & 86 & 31 & 0/7 & 7.857\\
+支持机位合计 & 15 & 182 & 110 & 5/15 & 4.800\\\midrule
+斜向（单列） & 7 & 88 & 50 & 0/7 & 5.429\\
+\bottomrule
+\end{tabularx}
+\smallnote{侧面可用帧 4,415/4,651（94.9\%），正面 3,002/4,172（72.0\%），斜向 3,410/4,282（79.6\%）。}
+\plot{errors}{.95}
+\capline{图 5　支持机位的逐段计数。S 为侧面，F 为正面，圆与叉重合表示数量相等。}
+\smallnote{15 段中有 10 段少计。正面贡献了 72 次绝对误差中的 55 次。S02、S03 和 S05 合计贡献侧面全部 17 次绝对误差。各片段可能来自相同参与者，不能当作 15 名独立被试。}
+
+\clearpage
+\heading{09}{计数、阶段和裁判结论怎样分开看}
+\parthead{可用帧很多，为什么一次也没有计入}
+正面片段 F05 有 522 帧，485 帧通过质量检查，占 92.9\%。引擎根据骨盆相对站立参考点的高度变化和躯干长度计算正面特征。默认准备条件要求该数值连续至少 0.16 秒达到 162。在每秒 30 帧下，通常需要连续 6 个采样点。
+
+\plot{F05}{.98}
+\capline{图 6　F05 的正面特征。橙点表示达到门槛，起始两个点接近重合。缺口为无效帧。}
+全片仅在 0.00、0.10 和 6.40 秒达到门槛，最长连续 1 帧。485 个有效帧均停在准备阶段，12 次尝试均未计入。正面特征来自二维投影，不能把 162 直接理解为实测膝角。F06 也录得零次，但只有 162/562 帧可用，其中有 247 帧未检测到完整人体，另有 92 帧未通过关节可见度检查。两段应分别排查起始条件和跟踪质量。
+
+\parthead{起落次数完全一致，也可能与裁判判断不同}
+侧面片段 S08 的 13 次尝试中，系统记录 11 次完整与 2 次半程，裁判给出 7 次合格与 6 次无效。完整周期要求完成阶段转换，裁判还要检查髋部是否低于膝部、起身是否充分伸展。以系统完整次数和裁判合格数对照，15 段中 5 段完全一致，平均绝对差为 4.20 次。
+
+\capline{表 7　按时间交并比至少 0.50 匹配的 102 对周期，另列未匹配的标注}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+裁判标签 & 系统完整 & 系统半程 & 未匹配标注 & 合计\\\midrule
+合格 & 84 & 8 & 58 & 150\\
+无效 & 9 & 1 & 22 & 32\\
+\bottomrule
+\end{tabularx}
+另有 8 个系统区间没有匹配。放宽交并比到 0.30，配对数由 102 增至 105。单纯放宽时间匹配条件只能多对齐少数周期。未配对可能来自漏计、周期合并或时间边界差异，不能全部认定为漏检。表中仅比较周期匹配与裁判判定。
+
+\clearpage
+\renewcommand{\arraystretch}{1.12}
+\setlength{\parskip}{2.4pt}
+\heading{10}{算法对照与参数敏感性}
+\parthead{合成回放中的优势没有在这批视频上重现}
+在 15 段侧面和正面视频上，固定阈值法的平均绝对误差比完整方法低 3.00 次。前者达到底部门槛即计入，后者还需持续满足多个阶段条件。先前合成中断场景验证了等待回程的作用，真人片段则暴露出严格确认带来的漏计风险。
+
+\capline{表 8　所有行共享输入。下方三行在查看误差之后试算，与原始结果分开报告}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+方法 & 整段一致 & 相差至多一次 & MAE（次） & 配对周期数\\\midrule
+固定阈值 B0 & 6/15 & 10/15 & 1.80 & 131\\
+阶段法 B1 & 5/15 & 5/15 & 4.80 & 102\\
+完整方法（原版） & 5/15 & 5/15 & 4.80 & 102\\\midrule
+准备门槛由 162 降至 158 & 6/15 & 7/15 & 3.87 & 114\\
+确认时长由 0.16 降至 0.08 秒 & 5/15 & 6/15 & 3.87 & 114\\
+同时调整两项 & 6/15 & 8/15 & 3.07 & 125\\
+\bottomrule
+\end{tabularx}
+\plot{comparison}{.86}
+\capline{图 7　逐机位比较每段平均绝对误差，越低越好。斜向未计入表 8。}
+同时调整两项后，绝对误差总和从 72 降至 46，低于原版，仍高于 B0 的 27。F05 和 F06 仍未计入，S06 从完全一致变为多计一次。以上是同批数据上的探索，未改动发布版本，后续需用未参与选参的片段复查。
+
+\parthead{数据核查与复现}
+\smallnote{逐次标签、二进制标签和 CSV 一致。D04、S05 的附加汇总各多 1 次，采用逐次标签。5 段出现标注间隙或重叠，保留原边界。剔除其中 4 段支持机位视频后，另 11 段配对 85/133。本节统计限于这批深蹲视频。}
+\smallnote{来源为 \href{https://github.com/lc-leonardo/CFRep/tree/38094763b71f57945ca4e409f241892d15c4a32c}{Alves 等，CFRep（3809476）}。代码为 \href{https://github.com/Episodes202/FitMirror/tree/9c2cade7854dbe1541f94e4fa85fa291a1069f16}{FitMirror（9c2cade）}。每秒 30 帧，长边最多 960 像素。一对一匹配先最大化配对数，再最大化总交并比。}
+\clearpage
+\heading{11}{俯卧撑的完整起落与漏计}
+\parthead{先看画面，再对照系统计数}
+Kaggle 的 Workout/Exercises Video\cite{workout} 只提供动作类别。用 AI 查看抽帧画面，从 56 段俯卧撑中选出 20 段单人、侧面或近侧面、双脚支撑且可判断起落的短片。其余 36 段含变式、遮挡、切镜或机位不适，未纳入计数。选择过程没有使用系统计数。
+
+每隔约 0.25 秒复核一次画面。从高位下落并回到高位记 1 次，首尾截断的半程不计。保留只有下降过程的 P15。回放前固定参考次数，系统输出取完整次数。本节只比较完整起落次数，不据此推断动作规范性。
+
+\capline{表 9　20 段合计参考 30 次。误差按段计算，最后三行为同批数据上的探索}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+方法 & 计数 & 一致段数 & 少计段数 & 多计段数 & MAE（次）\\\midrule
+固定阈值 B0 & 31 & 10 & 3 & 7 & 0.65\\
+阶段法 B1 & 17 & 11 & 9 & 0 & 0.65\\
+完整方法（原版） & 17 & 11 & 9 & 0 & 0.65\\\midrule
+准备肘角由 $150^\circ$ 降至 $147^\circ$ & 19 & 13 & 7 & 0 & 0.55\\
+确认由 0.16 缩至 0.08 秒 & 23 & 16 & 4 & 0 & 0.35\\
+同时调整两项 & 23 & 16 & 4 & 0 & 0.35\\
+\bottomrule
+\end{tabularx}
+\plot{video-pushup}{1}
+\capline{图 8　逐段完整起落次数。圆与叉重合表示缩短确认时间后计数不变。}
+\parthead{为什么总数接近，逐段误差却相同？}
+B0 在 7 段多计、3 段少计，正负误差相抵后总数只多 1 次。原版在 9 段少计，合计少 13 次。两种方法逐段绝对误差之和都是 13 次。
+
+原版有 2,350/2,862 帧通过质量检查。P01 至 P03 有 449/450 帧触发裁切提示，三段共少计 6 次。P16 的 140 帧均通过，但视频结束时尚未确认完整回程。缩短确认时间后，P16 等 5 段恢复一致，前三段仍为零。两类问题需要分别检查。
+
+\smallnote{P04 开头接近下降起点。若少认一次，原版 MAE 为 0.60 次，缩短确认时间后为 0.30 次。试算没有改动发布版本，需用新片段验证。}
+
+\clearpage
+\heading{12}{平板支撑的可见时长与有效计时}
+\parthead{计时从哪一帧开始？}
+从同一数据集的 7 段平板支撑视频中各选一个连续侧面区间，避开切镜、跪地和明显遮挡。AI 先按画面确定支撑区间，再逐段重置分析引擎。可见时长取入选首尾帧时间戳之差，以帧序号和视频标称帧率换算。
+
+原版要求关键点可用、髋部相对肩踝连线的偏移绝对值不超过 0.065、膝角至少 $150^\circ$。初始稳定确认需 0.30 秒。仅在保持状态下累计连续有效帧间隔。画面可见支撑不保证每帧都符合姿态规则，因此下表衡量计时差异，无法判定姿态对错。
+
+\capline{表 10　每个区间的计时结果。累计占比为系统计时除以可见时长}
+\noindent\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+片段及选取依据 & 可见（秒） & 计入（秒） & 差额（秒） & 累计占比\\\midrule
+H01　镜头绕行前 & 3.97 & 0.60 & 3.37 & 15.1\%\\
+H02　跪地之前 & 3.74 & 1.80 & 1.94 & 48.2\%\\
+H03　屋顶侧面 & 2.54 & 2.24 & 0.30 & 88.2\%\\
+H04　画面切换后 & 3.34 & 2.74 & 0.60 & 82.0\%\\
+H05　倒计时长镜头 & 29.48 & 29.16 & 0.32 & 98.9\%\\
+H06　镜头拉近前 & 5.97 & 0.00 & 5.97 & 0.0\%\\
+H07　两次切镜之间 & 4.50 & 3.10 & 1.40 & 68.9\%\\\midrule
+合计（按未舍入值计算） & 53.53 & 39.63 & 13.90 & 74.0\%\\
+\bottomrule
+\end{tabularx}
+\plot{video-plank}{.94}
+\capline{图 9　每段可见时间的去向。右侧数字为累计占比。膝角单独超限为 0 秒。}
+\parthead{13.90 秒差额中，11.31 秒对应髋部偏移超限}
+按帧间隔结束时的状态归类，其余差额来自等待确认约 2.55 秒和画面质量检查约 0.03 秒。H06 共有 179/180 帧可用，仍有 5.94 秒髋部偏移超限。仅凭二维画面无法区分实际姿态、拍摄投影与关键点误差的影响。
+
+\smallnote{H05 占总可见时长的 55.1\%。若每段等权，平均累计占比为 57.3\%。去掉 H05 后，另六段合并为 43.5\%。片段可能含相同人物或场景，不能解释为七名独立受试者。}
+\clearpage
+\endgroup
+\topic{13}{系统验证与工程复查}
 \parthead{一次可重复的训练流程}
 本机 Web 兼容入口用空数据库启动，选择“5 完整 + 2 半程”。在没有打开摄像头的情况下，系统回放 405 帧合成骨架，进入报告页并提供历史记录。相同场景在小程序 JS 引擎中同样输出 5 次完整、2 次半程。
 
-\fig{.77}{../demos/web-report.png}{图 5　Web 兼容入口实录中的合成样例报告}
+\fig{.77}{figures/web-report.png}{图 10　Web 兼容入口实录中的合成样例报告}
 \note{本页 100\% 为该合成片段的有效帧比例。截图中的服务端处理时间只涵盖此次网页演示。}
 
-\fc{表 6　公开检出副本的自动化验证记录}
+\fc{表 11　公开检出副本的自动化验证记录}
 \noindent\begin{tabularx}{\linewidth}{@{}L{33mm}L{31mm}Y@{}}
 \toprule
 检查 & 结果 & 覆盖重点\\\midrule
@@ -221,39 +362,46 @@ Python 套件 & 129 项通过 & 模型空白输入、指标、接口和数据存
 \end{tabularx}
 \note{环境为 Windows、Node.js 24.24.0、Python 3.12.6。242 项跨端检查已包含于 Node 套件，不重复累加。一个正面深蹲起始阶段允许特定的两帧和一次切换提前，允许范围为 0.16 秒。}
 
-\topic{09}{结论、限制与复现说明}
+\topic{14}{结论、限制与复现说明}
 \parthead{项目结论}
-同一片段的计数、姿态、保持时间和可评价覆盖率回答不同问题。合成中断实验支持等待周期闭合的设计，历史公开骨架说明调整回程门槛可以减少部分漏计。对于手机端跨人识别能力、姿态判断准确性与纠错效果，目前证据不足。
+合成中断实验显示，等待完整回程能减少中断时的误计。实际视频中，深蹲正面拍摄和俯卧撑贴近画面边缘都会带来漏计。平板支撑即使关键点可见，也可能因髋部偏移未通过而暂停计时。应分别追踪入镜、动作阶段和计时条件。
 
-\parthead{已有真机证据和待测范围}
-本组保留的早期一次真机侧面深蹲演示中，回看记录与系统均为 5 次，报告记录 23 秒，其中 290/299 帧有效，覆盖率约 97\%。这是单例的既有记录，未作双人独立标注，缺少实际设备型号和模型哈希。公开材料仅引用汇总读数，不提供私人录屏。未进行本轮新增真人实验，未声称达到整组一致率 95\%、八类 Macro-F1 0.80、持续 15 FPS 或平均显示延迟 300 毫秒以内的目标。
+\parthead{三类结果可以说明什么}
+深蹲采用裁判逐次标注。调整准备门槛与确认时间后，支持机位的平均绝对误差从 4.80 降到 3.07 次，仍高于固定阈值法的 1.80 次。俯卧撑缩短确认时间后，平均绝对误差从 0.65 降到 0.35 次。以上试算与原版共享样本，未作独立验证。
+
+俯卧撑的参考次数与平板支撑的可见区间由 AI 复核画面获得。两者可用于定位与画面的差异。计时差额包含稳定确认和规则暂停。三种动作的计量单位和参考来源不同，不合并计算准确率。
 
 \parthead{工程复查与修正}
-旧版采集文件独立于训练记录，清空历史后可能残留。修订后按应用目录删除，并在快照中排除采集编号和文件路径。数据库显式释放连接，正常提交与异常回滚都有回归用例。标定工具曾从多条命中提示中优先选择给定标签，现单列多标签命中。正式评测仍使用独立标注，用户设置的目标次数只用于描述完成度。
+旧版采集文件独立于训练记录，清空历史后可能残留。修订后按应用目录删除，并在快照中排除采集编号和文件路径。数据库显式释放连接，正常提交与异常回滚都有回归用例。标定工具曾从多条命中提示中优先选择给定标签，现单列多标签命中。用户设置的目标次数仅用于计算训练完成度，不参与误差计算。
 
 \parthead{复现入口与分工}
-公开仓库按模块展示感知与端侧部署、时序判断、评测与标定、界面及验证四类工作。检查者可从根目录的 \src{README.md} 进入演示及各模块。源码基线为 \src{bad51da}，回归入口为 \src{tools/review/check.py}。逐场景数据、历史标定摘要和 Demo 记录在 \src{docs/evidence/}。合成实验可以重建，历史汇总不能替代原始参与者数据。
+公开仓库按模块展示感知与端侧部署、时序判断、评测与标定、界面及验证四类工作。检查者可从根目录的 \src{README.md} 进入演示及各模块。视频回放使用 \src{9c2cade}，回归入口为 \src{tools/review/check.py}。逐场景数据、历史标定摘要和 Demo 记录在 \src{docs/evidence/}。合成实验可以重建，历史汇总不能替代原始参与者数据。
 
-\parthead{下一步验证设计}
-按参与者固定开发、验证、测试分组，分别保存两名标注者在不看预测时记录的周期与姿态标签。单独保留无法评价及标注分歧，复核后再计算指标。性能验证固定机型、应用版本、实际引擎与机位，预热后分别记录处理帧率、丢帧比例和采集至显示延迟的均值与 P95。按设备列出结果，不以合成吞吐量代替手机测量。
+\parthead{从误差定位到复测}
+后续复测时固定参数，在新视频上分别检查正面深蹲的起始条件和俯卧撑的入画情况。平板支撑按片段报告可见时长、系统累计时长和暂停原因，同时列出按段和按时长汇总的比例。
 
 \clearpage
 \phantomsection\pdfbookmark[1]{参考文献与证据索引}{references}
 \renewcommand{\refname}{参考文献}
-\begin{thebibliography}{9}
-\setlength{\itemsep}{6pt}
+\small\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
 \bibitem{pose} Bazarevsky V, Grishchenko I, Raveendran K, et al. BlazePose: On-device Real-time Body Pose Tracking. 2020. \href{https://arxiv.org/abs/2006.10204}{arXiv:2006.10204}.
 \bibitem{mmfit} Strömbäck D, Huang S, Radu V. MM-Fit: Multimodal Deep Learning for Automatic Exercise Logging across Sensing Devices. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 2020, 4(4), Article 168. \href{https://doi.org/10.1145/3432701}{doi:10.1145/3432701}.
 \bibitem{ec3d} Zhao Z, Kiciroglu S, Vinzant H, et al. 3D Pose Based Feedback for Physical Exercises. Asian Conference on Computer Vision, 2022. \href{https://openaccess.thecvf.com/content/ACCV2022/papers/Zhao_3D_Pose_Based_Feedback_For_Physical_Exercises_ACCV_2022_paper.pdf}{CVF Open Access}.
 \bibitem{filter} Casiez G, Roussel N, Vogel D. 1\,€ Filter: A Simple Speed-based Low-pass Filter for Noisy Input in Interactive Systems. CHI, 2012, 2527--2530. \href{https://doi.org/10.1145/2207676.2208639}{doi:10.1145/2207676.2208639}.
 \bibitem{dtw} Sakoe H, Chiba S. Dynamic Programming Algorithm Optimization for Spoken Word Recognition. IEEE Transactions on Acoustics, Speech, and Signal Processing, 1978, 26(1), 43--49. \href{https://doi.org/10.1109/TASSP.1978.1163055}{doi:10.1109/TASSP.1978.1163055}.
+\bibitem{cfrep} Alves L, Li F, Xu L. CFRep. Functional fitness repetition validation dataset. 2025. \href{https://github.com/lc-leonardo/CFRep/tree/38094763b71f57945ca4e409f241892d15c4a32c}{GitHub 3809476}. 访问日期 2026 年 12 月 16 日。
+\bibitem{workout} Abdillah H. \href{https://www.kaggle.com/datasets/hasyimabdillah/workoutfitness-video}{Workout/Exercises Video}. Kaggle, v5, 2023. CC BY-NC-SA 4.0. 访问日期 2026 年 12 月 16 日。
 \end{thebibliography}
-\parthead{图表与原始记录索引}
-以下文件均以公开仓库为根目录。论文说明技术或数据来源，本文报告的实验数字来自项目本身。
-\begin{itemize}
-\item 图 1、图 2 由 \src{demos/export.cjs --full} 导出端侧轨迹，使用 \src{report/figures.py} 绘制。图 5 来自 \src{demos/04-web.mp4} 的同次运行。
+\setlength{\parskip}{1pt}\parthead{图表与原始记录索引}
+主项目文件以代码仓库为根目录，公开视频回放另附复现包。
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item 图 5 至 7、表 6 至 8 见 \src{clips.csv}、\src{diagnostics.csv} 与 \src{sensitivity.csv}。
+\item 图 8、9 及表 9、10 数据见 \src{extra/results/}。选段记录另见\\
+ \src{extra/reference.csv}。包内不含真人画面。
+\item 图 1、图 2 由 \src{demos/export.cjs --full} 导出端侧轨迹，使用 \src{report/figures.py} 绘制。图 10 来自 \src{demos/04-web.mp4} 的同次运行。
 \item 表 1、表 2 对应 \src{MiniProgram/utils/} 和 \src{Server/fitmirror/}。表 3 说明输入及其证据范围。
-\item 图 3 和表 4 取自 \src{docs/evidence/synthetic.csv}。表 6 对应 \src{docs/evidence/checks.txt}。
+\item 图 3 和表 4 取自 \src{docs/evidence/synthetic.csv}。表 11 对应 \src{docs/evidence/checks.txt}。
 \item 图 4 和表 5 的标定记录保存在 \src{docs/evidence/}。门槛调整见\\
 \src{threshold-calibration-eval.txt}，站距分析见 \src{new-rules-eval.txt}。
 \end{itemize}

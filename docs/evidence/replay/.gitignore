@@ -1,0 +1,10 @@
+private/
+derived/
+cf.json
+__pycache__/
+extra/video/
+extra/cache/
+extra/review/
+*.mp4
+*.MOV
+*.jsonl

@@ -1,0 +1,28 @@
+id,exercise,start_s,end_s,ref_reps,bottom_approx_s,review
+P01,pushup,0,,2,1.1 2.9,full
+P02,pushup,0,,2,1.74 3.75,full
+P03,pushup,0,,2,0.75 2.8,full
+P04,pushup,0,,2,0.75 3.1,borderline_start
+P05,pushup,0,,1,2.24,full
+P06,pushup,0,,2,1.74 4.0,full
+P07,pushup,0,,2,0.9 3.0,full
+P08,pushup,0,,1,2.24,full
+P09,pushup,0,,2,1.85 4.1,full
+P15,pushup,0,,0,,descent_only
+P16,pushup,0,,1,3.3,near_end
+P19,pushup,0,,1,2.65,head_edge
+P21,pushup,0,,1,3.6,letterboxed
+P24,pushup,0,,1,2.45,full
+P36,pushup,0,,2,1.37 3.1,full
+P38,pushup,0,,2,2.37 4.15,full
+P42,pushup,0,,2,1.0 3.5,full
+P44,pushup,0,,1,1.1,full
+P45,pushup,0,,1,2.25,full
+P50,pushup,0,,2,1.4 3.62,full
+H01,plank,0,4.0,,,before_orbit
+H02,plank,0.5,4.25,,,before_kneeling
+H03,plank,0,2.55,,,rooftop
+H04,plank,0.5,3.85,,,after_transition
+H05,plank,0.5,30,,,countdown
+H06,plank,0,6,,,before_zoom
+H07,plank,15.5,20,,,between_cuts

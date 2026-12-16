@@ -6,7 +6,7 @@
 
 [播放或下载 65 秒算法演示](https://raw.githubusercontent.com/Episodes202/FitMirror/main/demos/FitMirror.mp4)　[查看 Web 系统实录](demos/04-web.mp4)　[代码审查路线](docs/REVIEW.md)　[复现与测试](docs/TESTING.md)　[文档索引](docs/README.md)
 
-**结题答辩**　[演示文稿 PDF](defense/FitMirror.pdf)　[下载 PPTX](https://raw.githubusercontent.com/Episodes202/FitMirror/main/defense/FitMirror.pptx)　[讲稿与常见问题](defense/README.md)　[结题报告 PDF](report/main.pdf)　[LaTeX 源码](report/)　[验证空表](docs/validation/)
+**结题答辩**　[演示文稿 PDF](defense/FitMirror.pdf)　[下载 PPTX](https://raw.githubusercontent.com/Episodes202/FitMirror/main/defense/FitMirror.pptx)　[讲稿与常见问题](defense/README.md)　[结题报告 PDF](report/main.pdf)　[LaTeX 源码](report/)　[复测表格](docs/validation/)
 
 现场可[下载完整仓库](https://github.com/Episodes202/FitMirror/archive/refs/heads/main.zip)并解压，双击 `demos/index.html` 离线播放。按 0 播放合集，1–3 播放分段，4 切换到系统操作，F 进入全屏。
 
@@ -69,7 +69,7 @@ flowchart LR
 | [MiniProgram/utils](MiniProgram/utils/) | [模型选择](MiniProgram/utils/pose-engines.js)、[端侧推理](MiniProgram/utils/mediapipe-pose.js)、[本机记录](MiniProgram/utils/local-store.js) |
 | [local-analysis](MiniProgram/utils/local-analysis/) | [动作引擎](MiniProgram/utils/local-analysis/engine.js)、[时序对齐](MiniProgram/utils/local-analysis/temporal.js)、[反馈规则](MiniProgram/utils/local-analysis/knowledge.js) |
 | [Server/fitmirror](Server/fitmirror/) | Python 参考实现、单用户兼容 API、可选云身份与备份。网页代码在 [Server/web](Server/web/) |
-| [Server/evaluation](Server/evaluation/) | 固定场景基准、消融、独立标注清单校验与指标 |
+| [Server/evaluation](Server/evaluation/) | 固定场景基准、消融、评测清单校验与指标 |
 | [tests](tests/) · [客户端测试](MiniProgram/tests/) · [服务端测试](Server/tests/) | 模型分包、对照输入、离线流程、存储、接口与评测边界 |
 | [report](report/) · [defense](defense/) | LaTeX 源文件与图表脚本、结题报告、演示文稿和逐页讲稿 |
 | [tools](tools/) · [demos](demos/) · [docs](docs/) | 模型构建、标定、语音生成、演示、测试结果与项目文档 |
@@ -78,6 +78,8 @@ flowchart LR
 
 在 [24 个合成场景与 8 种方法](docs/evidence/synthetic.csv)中，固定阈值法命中 15/18 个动态场景，阶段法命中 18/18。差异全部出现在跟踪中断时。合成场景没有证实校准或 DTW 带来额外计数增益。
 
-历史 MM-Fit 骨架回放中，深蹲整组计数一致为 62/64。俯卧撑 65 组中 43 组符合入画条件，调整后其中 18 组一致。结果用于迭代诊断。详见[实验口径](docs/EVALUATION.md)与[历史记录](docs/evidence/threshold-calibration-eval.txt)。尚无本次独立真人实验或跨设备性能结论。
+历史 MM-Fit 骨架回放中，深蹲整组计数一致为 62/64。俯卧撑 65 组中 43 组符合入画条件，调整后其中 18 组一致。结果用于迭代诊断。详见[实验口径](docs/EVALUATION.md)与[历史记录](docs/evidence/threshold-calibration-eval.txt)。
+
+[三类动作的公开视频回放](docs/evidence/replay/)使用同一版本的分析引擎。深蹲对照 CFRep 裁判记录，15 段支持机位视频的尝试次数平均绝对误差为 4.80 次。另用 AI 复核抽帧画面，20 段俯卧撑中有 11 段完整计数一致。7 个平板支撑区间共可见 53.53 秒，系统计入 39.63 秒。各项统计分别描述计数与计时。[实验附录](docs/evidence/replay/analysis-output/supplement.pdf)列出样本范围和同批参数试算。
 
 姿态规则为工程试行版本，反馈供训练回顾使用。公开仓库不包含参与者影像、个人编号、设备备份、私有 AppID 或恢复密钥。查阅[隐私说明](docs/PRIVACY.md)、[第三方说明](THIRD_PARTY.md)与[贡献指南](CONTRIBUTING.md)。项目整体许可尚未指定。
